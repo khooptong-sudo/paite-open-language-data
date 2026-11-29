@@ -2,6 +2,17 @@
   "entries": [
     {
       "paite": "A",
+      "english": "Locative particle",
+      "note": "links the location phrase",
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Phek tung a meng atu.",
+        "english": "The cat sits on the warm mat."
+      }
+    },
+    {
+      "paite": "A",
       "english": "(particle)",
       "note": "grammatical particle",
       "source": "note",
@@ -300,6 +311,17 @@
       }
     },
     {
+      "paite": "A hahsiang uh",
+      "english": "They cleaned",
+      "note": "third person plural verb phrase",
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Khotang tuailaite'n lampite a hahsiang uh.",
+        "english": "The village youth helped clean the road."
+      }
+    },
+    {
       "paite": "A ham",
       "english": "It barks",
       "note": "ham = to bark",
@@ -467,6 +489,17 @@
       "example": {
         "paite": "A pa bawmlang a khaipih/A pa bawmlang khai a khaipih",
         "english": "She helps her father carry the basket."
+      }
+    },
+    {
+      "paite": "A khak",
+      "english": "He closes",
+      "note": null,
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Kongpi awl in a khak.",
+        "english": "He closes the gate slowly."
       }
     },
     {
@@ -1615,6 +1648,17 @@
     },
     {
       "paite": "Ah",
+      "english": "In / on / at",
+      "note": null,
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Video khat ka en uh internet ah.",
+        "english": "We watched a video on the internet."
+      }
+    },
+    {
+      "paite": "Ah",
       "english": "In/on/at",
       "note": "locative particle",
       "source": "note",
@@ -2335,6 +2379,17 @@
     },
     {
       "paite": "Ama'n",
+      "english": "She/he (third person pronoun, ergative)",
+      "note": "Contraction of Ama + in; used here for 'she'.",
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Ama'n vualzohna lawmman neuchik khat atang kha.",
+        "english": "She won a small prize."
+      }
+    },
+    {
+      "paite": "Ama'n",
       "english": "She (ergative)",
       "note": "ama + -n ergative marker",
       "source": "note",
@@ -2990,6 +3045,17 @@
       }
     },
     {
+      "paite": "Atang kha",
+      "english": "Won / obtained (past)",
+      "note": "Verb phrase indicating past acquisition.",
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Ama'n vualzohna lawmman neuchik khat atang kha.",
+        "english": "She won a small prize."
+      }
+    },
+    {
       "paite": "Atawi uh",
       "english": "They carry",
       "note": "a- + tawi 'carry' + uh plural marker",
@@ -2998,6 +3064,17 @@
       "example": {
         "paite": "Numeite'n khua tuikhuk ua pan in tui atawi uh.",
         "english": "Women carry water from the village well."
+      }
+    },
+    {
+      "paite": "Atu",
+      "english": "Sits",
+      "note": "from the note 'a tu hi'",
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Phek tung a meng atu.",
+        "english": "The cat sits on the warm mat."
       }
     },
     {
@@ -3565,6 +3642,17 @@
       "example": {
         "paite": "Kong bul ah mei ka de uh",
         "english": "We light lamps at the door."
+      }
+    },
+    {
+      "paite": "Bun",
+      "english": "Wear (shoes)",
+      "note": null,
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Tai ding in kimawlna khedap ka bun.",
+        "english": "I wear my sports shoes to run."
       }
     },
     {
@@ -4244,6 +4332,17 @@
       }
     },
     {
+      "paite": "Ding in",
+      "english": "In order to / for",
+      "note": "purpose marker",
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Tai ding in kimawlna khedap ka bun.",
+        "english": "I wear my sports shoes to run."
+      }
+    },
+    {
       "paite": "Dip",
       "english": "Epigastric",
       "note": null,
@@ -4339,6 +4438,17 @@
       "example": {
         "paite": "Tukum buh kihau chiat eive khosung miteng in",
         "english": "The village harvest was good this year."
+      }
+    },
+    {
+      "paite": "En",
+      "english": "Watch / look at",
+      "note": null,
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Video khat ka en uh internet ah.",
+        "english": "We watched a video on the internet."
       }
     },
     {
@@ -7022,6 +7132,17 @@
     },
     {
       "paite": "Ka",
+      "english": "I / we (subject marker)",
+      "note": null,
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Video khat ka en uh internet ah.",
+        "english": "We watched a video on the internet."
+      }
+    },
+    {
+      "paite": "Ka",
       "english": "My / I",
       "note": "first person possessive/subject marker",
       "source": "note",
@@ -8354,6 +8475,17 @@
       }
     },
     {
+      "paite": "Ka tanaute uh",
+      "english": "Our relatives",
+      "note": "ka ... uh marks first-person plural possessive",
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Khat veivei ka tanaute uh ka veh zelzel uh.",
+        "english": "We visit our relatives sometimes."
+      }
+    },
+    {
       "paite": "Ka tawl",
       "english": "I am tired",
       "note": "tawl = tired",
@@ -8553,6 +8685,17 @@
       "example": {
         "paite": "Ka pu toh kholak ah ka vak uh",
         "english": "My grandfather walks with me outside."
+      }
+    },
+    {
+      "paite": "Ka veh zelzel uh",
+      "english": "We visit",
+      "note": "veh means to visit; zelzel indicates doing occasionally or repeatedly",
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Khat veivei ka tanaute uh ka veh zelzel uh.",
+        "english": "We visit our relatives sometimes."
       }
     },
     {
@@ -9281,6 +9424,17 @@
       "example": null
     },
     {
+      "paite": "Khat veivei",
+      "english": "Sometimes",
+      "note": null,
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Khat veivei ka tanaute uh ka veh zelzel uh.",
+        "english": "We visit our relatives sometimes."
+      }
+    },
+    {
       "paite": "Khat-le-khat",
       "english": "Each other / one another",
       "note": "literally 'one-and-one'",
@@ -9887,6 +10041,17 @@
       "example": {
         "paite": "Zan nitakin khosungah vuah a zu.",
         "english": "Rain fell on the village last night."
+      }
+    },
+    {
+      "paite": "Khotang",
+      "english": "Village",
+      "note": "used in the sentence as the subject referent",
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Khotang tuailaite'n lampite a hahsiang uh.",
+        "english": "The village youth helped clean the road."
       }
     },
     {
@@ -10697,6 +10862,17 @@
       }
     },
     {
+      "paite": "Kimawlna khedap",
+      "english": "Sports shoes",
+      "note": null,
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Tai ding in kimawlna khedap ka bun.",
+        "english": "I wear my sports shoes to run."
+      }
+    },
+    {
       "paite": "Kimol",
       "english": "Play",
       "note": "Game a ka kimol hi",
@@ -11175,6 +11351,17 @@
       "source": "contributed",
       "reviewed_by": "Min Khooptong",
       "example": null
+    },
+    {
+      "paite": "Kongpi",
+      "english": "Gate",
+      "note": null,
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Kongpi awl in a khak.",
+        "english": "He closes the gate slowly."
+      }
     },
     {
       "paite": "Kou a di a",
@@ -11690,6 +11877,17 @@
       "example": null
     },
     {
+      "paite": "Lampite",
+      "english": "Roads",
+      "note": "plural of lampi, road",
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Khotang tuailaite'n lampite a hahsiang uh.",
+        "english": "The village youth helped clean the road."
+      }
+    },
+    {
       "paite": "Langkhat",
       "english": "The other half",
       "note": null,
@@ -11755,6 +11953,17 @@
       "example": {
         "paite": "Lawm diktak in hon zuau san ngei lou hi.",
         "english": "A true friend never lies."
+      }
+    },
+    {
+      "paite": "Lawmman",
+      "english": "Prize",
+      "note": null,
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Ama'n vualzohna lawmman neuchik khat atang kha.",
+        "english": "She won a small prize."
       }
     },
     {
@@ -14082,6 +14291,17 @@
       "example": null
     },
     {
+      "paite": "Neuchik",
+      "english": "Small",
+      "note": null,
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Ama'n vualzohna lawmman neuchik khat atang kha.",
+        "english": "She won a small prize."
+      }
+    },
+    {
       "paite": "Neute",
       "english": "Small (plural)",
       "note": "plural form of 'neu' (small)",
@@ -15539,6 +15759,17 @@
       "source": "contributed",
       "reviewed_by": "Min Khooptong",
       "example": null
+    },
+    {
+      "paite": "Phek",
+      "english": "Mat",
+      "note": null,
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Phek tung a meng atu.",
+        "english": "The cat sits on the warm mat."
+      }
     },
     {
       "paite": "Phek nem",
@@ -18853,6 +19084,17 @@
       "example": null
     },
     {
+      "paite": "Tuailaite'n",
+      "english": "Youth (ergative)",
+      "note": "the young people, marked as agent",
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Khotang tuailaite'n lampite a hahsiang uh.",
+        "english": "The village youth helped clean the road."
+      }
+    },
+    {
       "paite": "Tuak/mel",
       "english": "Looked/seemed",
       "note": "alternative forms given in the translation",
@@ -19190,6 +19432,17 @@
     },
     {
       "paite": "Tung",
+      "english": "On / top of",
+      "note": null,
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Phek tung a meng atu.",
+        "english": "The cat sits on the warm mat."
+      }
+    },
+    {
+      "paite": "Tung",
       "english": "Arrive",
       "note": null,
       "source": "note",
@@ -19453,6 +19706,17 @@
       "example": {
         "paite": "Numeite'n khua tuikhuk ua pan in tui atawi uh.",
         "english": "Women carry water from the village well."
+      }
+    },
+    {
+      "paite": "Uh",
+      "english": "Plural marker (we)",
+      "note": null,
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Video khat ka en uh internet ah.",
+        "english": "We watched a video on the internet."
       }
     },
     {
@@ -19864,6 +20128,17 @@
       "example": null
     },
     {
+      "paite": "Video",
+      "english": "Video",
+      "note": null,
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Video khat ka en uh internet ah.",
+        "english": "We watched a video on the internet."
+      }
+    },
+    {
       "paite": "Vok",
       "english": "Pig",
       "note": null,
@@ -20050,6 +20325,17 @@
       "example": {
         "paite": "Pawlpi te'n tuni in kimawlna ah vualzoh na a tang uh.",
         "english": "The team wins the match today."
+      }
+    },
+    {
+      "paite": "Vualzohna",
+      "english": "Victory",
+      "note": null,
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Ama'n vualzohna lawmman neuchik khat atang kha.",
+        "english": "She won a small prize."
       }
     },
     {
