@@ -55290,6 +55290,35 @@
 {"id": "community:675", "paite": "Video khat ka en uh internet ah.", "english": "We watched a video on the internet.", "source": "community", "split": "train"}
 {"id": "community:681", "paite": "Internet zangin limlakte ka kikhak sawn uh.", "english": "We shared photos over the internet.", "source": "community", "split": "train"}
 {"id": "community:688", "paite": "Ka pa'n thuthak lakkhawm a phone apat in asim zel.", "english": "My father uses the phone to read news.", "source": "community", "split": "train"}
+{"id": "community:2870", "paite": "Naupang te'n numeinu kiangah kipahthu agen uh.", "english": "The children thank the kind woman.", "source": "community", "split": "train"}
+{"id": "community:483", "paite": "Nasep khit a inkuan un aki kaikhawm/apaikhawm uh.", "english": "The family gathers after work.", "source": "community", "split": "train"}
+{"id": "community:1794", "paite": "Allu ser nih ka lei uh.", "english": "We bought two kilos of potatoes.", "source": "community", "split": "train"}
+{"id": "community:2926", "paite": "Ka khekor teng akawt gaivek vuak ka thuakna.", "english": "His pants are wet from rain.", "source": "community", "split": "train"}
+{"id": "community:385", "paite": "Ama'n sauce a chiam in anui.", "english": "He tasted the sauce and smiled.", "source": "community", "split": "train"}
+{"id": "community:532", "paite": "Kitenna vaiguan huai khua ah aomlel.", "english": "A wedding happened in the village.", "source": "community", "split": "train"}
+{"id": "community:532:1", "paite": "Khawta ah kitenna a om.", "english": "A wedding happened in the village.", "source": "community", "split": "train"}
+{"id": "community:694", "paite": "Ka lawmpa'n/nu'n a inn uapat hon phone/call.", "english": "My friend called me from his house.", "source": "community", "split": "dev"}
+{"id": "community:703", "paite": "Ka phone ah thuthak lakkhawm ka en.", "english": "I watched the news on my phone.", "source": "community", "split": "train"}
+{"id": "community:703:1", "paite": "Ka phone ah news ka na en.", "english": "I watched the news on my phone.", "source": "community", "split": "train"}
+{"id": "community:760", "paite": "Ka lawmte toh ball ka pek uh.", "english": "I am playing football with my friends.", "source": "community", "split": "train"}
+{"id": "community:768", "paite": "Pawlpi te'n tuni in kimawlna ah vualzoh na a tang uh.", "english": "The organisation won the match/game today.", "source": "community", "split": "train"}
+{"id": "community:773", "paite": "Thilpiak nalhtak a mu.", "english": "He/She got a beautiful gift.", "source": "community", "split": "train"}
+{"id": "community:773:1", "paite": "He/She received a wonderful gift.", "english": "He/She got a beautiful gift.", "source": "community", "split": "train"}
+{"id": "community:802", "paite": "Aman ball nakpi'n a pek.", "english": "He/she kick the ball hard.", "source": "community", "split": "train"}
+{"id": "community:802:1", "paite": "He/She kicked the ball hard.", "english": "He/she kick the ball hard.", "source": "community", "split": "train"}
+{"id": "community:819", "paite": "Amau ka chiamnuih bawlte ah anui uh.", "english": "They laugh at my jokes.", "source": "community", "split": "train"}
+{"id": "community:847", "paite": "Amau phaitam ahon hahsiang pih uh.", "english": "They helped us clean the yard.", "source": "community", "split": "train"}
+{"id": "community:847:1", "paite": "Amau huan hon hahsiang pih uh.", "english": "They helped us clean the yard.", "source": "community", "split": "train"}
+{"id": "community:851", "paite": "Nitengin ka kipanpih tuah zel uh.", "english": "We support each other daily.", "source": "community", "split": "train"}
+{"id": "community:861", "paite": "Mipi hong paikhawm uh ka khua ua nopbawlhun zang ding in.", "english": "People gather in the village for the festival.", "source": "community", "split": "train"}
+{"id": "community:882", "paite": "Ama'n khuang atum siam mahmah.", "english": "He beats the drum very well.", "source": "community", "split": "train"}
+{"id": "community:896", "paite": "La in hon su lim mahmah.", "english": "The songs fill the air with joy.", "source": "community", "split": "train"}
+{"id": "community:901", "paite": "Khuangtum toh kituak in a laam uh.", "english": "The dancers move to the beat of drums.", "source": "community", "split": "train"}
+{"id": "community:903", "paite": "Nektheihte a houh tuk in alim vanglak.", "english": "The food is simple but very tasty.", "source": "community", "split": "train"}
+{"id": "community:913", "paite": "Aman muza/moja a khut in sawp.", "english": "He washes his socks by hand.", "source": "community", "split": "train"}
+{"id": "community:915", "paite": "Puansan pen analh mahmah.", "english": "The red dress looks very nice.", "source": "community", "split": "train"}
+{"id": "community:928", "paite": "Ka sanggampa'n a khekol a botsia.", "english": "My brother tore his new trousers.", "source": "community", "split": "train"}
+{"id": "community:932", "paite": "Dawr ah khedap leh chappal a kizuak.", "english": "The shop sells shoes and sandals.", "source": "community", "split": "train"}
 {"id": "community:239", "paite": "Dawr nei pa sum a pe khin.", "english": "He paid the shopkeeper.", "source": "community", "split": "train"}
 {"id": "community:241", "paite": "Khedap hoih hiah a zuak uh", "english": "They sell good shoes here.", "source": "community", "split": "train"}
 {"id": "community:223", "paite": "Huainu'n sumsiik sawm a pia", "english": "She paid ten coins.", "source": "community", "split": "train"}
