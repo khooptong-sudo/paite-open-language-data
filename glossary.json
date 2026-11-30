@@ -2,6 +2,17 @@
   "entries": [
     {
       "paite": "A",
+      "english": "Their",
+      "note": "third person plural possessive prefix",
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Khuangtum toh kituak in a laam uh.",
+        "english": "The dancers move to the beat of drums."
+      }
+    },
+    {
+      "paite": "A",
       "english": "Locative particle",
       "note": "links the location phrase",
       "source": "note",
@@ -174,12 +185,34 @@
       }
     },
     {
+      "paite": "A botsia",
+      "english": "Tore it",
+      "note": "botsia = tore/ripped",
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Ka sanggampa'n a khekol a botsia.",
+        "english": "My brother tore his new trousers."
+      }
+    },
+    {
       "paite": "A bul a baal",
       "english": "From the very beginning",
       "note": null,
       "source": "contributed",
       "reviewed_by": "Richard Ngaihte",
       "example": null
+    },
+    {
+      "paite": "A chiam",
+      "english": "Tasted it",
+      "note": "chiam = to taste; a- marks third-person object",
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Ama'n sauce a chiam in anui.",
+        "english": "He tasted the sauce and smiled."
+      }
     },
     {
       "paite": "A dai",
@@ -528,6 +561,17 @@
       "source": "contributed",
       "reviewed_by": "Richard Ngaihte",
       "example": null
+    },
+    {
+      "paite": "A khekol",
+      "english": "His trousers",
+      "note": "khekol = trousers; a = his",
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Ka sanggampa'n a khekol a botsia.",
+        "english": "My brother tore his new trousers."
+      }
     },
     {
       "paite": "A khen",
@@ -1997,6 +2041,17 @@
       }
     },
     {
+      "paite": "Ahon hahsiang pih uh",
+      "english": "Helped us clean",
+      "note": "verb phrase meaning to help clean",
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Amau phaitam ahon hahsiang pih uh.",
+        "english": "They helped us clean the yard."
+      }
+    },
+    {
       "paite": "Ahon pia",
       "english": "Gave (to me)",
       "note": "pia = give; ahon- indicates past action directed toward the speaker",
@@ -2046,6 +2101,17 @@
       "example": {
         "paite": "Zing meh di'n aktui pum nih akang hi.",
         "english": "He fries two eggs for breakfast."
+      }
+    },
+    {
+      "paite": "Akawt",
+      "english": "Wet",
+      "note": null,
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Ka khekor teng akawt gaivek vuak ka thuakna.",
+        "english": "His pants are wet from rain."
       }
     },
     {
@@ -2364,6 +2430,17 @@
       "example": {
         "paite": "Buh leh meh housim abang na a alim mahmah.",
         "english": "The meal was simple but very tasty."
+      }
+    },
+    {
+      "paite": "Allu",
+      "english": "Potato",
+      "note": null,
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Allu ser nih ka lei uh.",
+        "english": "We bought two kilos of potatoes."
       }
     },
     {
@@ -2919,6 +2996,17 @@
       "example": {
         "paite": "Ama'n huansung ah anteh-louhing asuan.",
         "english": "She grew herbs near the kitchen door."
+      }
+    },
+    {
+      "paite": "Anui",
+      "english": "He smiled",
+      "note": "nui = to smile; a- third-person subject marker",
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Ama'n sauce a chiam in anui.",
+        "english": "He tasted the sauce and smiled."
       }
     },
     {
@@ -3755,6 +3843,14 @@
     },
     {
       "paite": "Chiang in",
+      "english": "When?",
+      "note": "Ka pa hongpai chiangin hih heh aw. When my father comes, ok?",
+      "source": "contributed",
+      "reviewed_by": "Min Khooptong",
+      "example": null
+    },
+    {
+      "paite": "Chiang in",
       "english": "That time",
       "note": null,
       "source": "contributed",
@@ -4533,6 +4629,17 @@
       "source": "contributed",
       "reviewed_by": "Min Khooptong",
       "example": null
+    },
+    {
+      "paite": "Gaivek",
+      "english": "Rain",
+      "note": null,
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Ka khekor teng akawt gaivek vuak ka thuakna.",
+        "english": "His pants are wet from rain."
+      }
     },
     {
       "paite": "Gambup",
@@ -6558,6 +6665,28 @@
     },
     {
       "paite": "In",
+      "english": "With/by (instrumental)",
+      "note": "khut in = by hand",
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Aman muza/moja a khut in sawp.",
+        "english": "He washes his socks by hand."
+      }
+    },
+    {
+      "paite": "In",
+      "english": "And / having done so",
+      "note": "connective particle linking the clauses",
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Ama'n sauce a chiam in anui.",
+        "english": "He tasted the sauce and smiled."
+      }
+    },
+    {
+      "paite": "In",
       "english": "With/by (instrumental marker)",
       "note": null,
       "source": "note",
@@ -7561,6 +7690,17 @@
       }
     },
     {
+      "paite": "Ka khekor",
+      "english": "My pants",
+      "note": null,
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Ka khekor teng akawt gaivek vuak ka thuakna.",
+        "english": "His pants are wet from rain."
+      }
+    },
+    {
       "paite": "Ka khua a sik",
       "english": "I have a fever",
       "note": "Also written as 'Ka khosik a'",
@@ -7739,6 +7879,17 @@
       "example": {
         "paite": "Sana neu ka lei",
         "english": "I bought a small clock."
+      }
+    },
+    {
+      "paite": "Ka lei uh",
+      "english": "We bought",
+      "note": "first person plural past form",
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Allu ser nih ka lei uh.",
+        "english": "We bought two kilos of potatoes."
       }
     },
     {
@@ -8245,6 +8396,17 @@
       }
     },
     {
+      "paite": "Ka phone ah news ka na en",
+      "english": "I watched the news on my phone",
+      "note": null,
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Ka phone ah news ka na en.",
+        "english": "I watched the news on my phone."
+      }
+    },
+    {
       "paite": "Ka pi",
       "english": "My grandma",
       "note": null,
@@ -8410,6 +8572,17 @@
     },
     {
       "paite": "Ka sanggampa'n",
+      "english": "My brother (subject)",
+      "note": "sanggampa = brother; ka = my; 'n marks ergative subject",
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Ka sanggampa'n a khekol a botsia.",
+        "english": "My brother tore his new trousers."
+      }
+    },
+    {
+      "paite": "Ka sanggampa'n",
       "english": "My brother (elder)",
       "note": "ka = my; sanggampa = elder brother; 'n = ergative marker",
       "source": "note",
@@ -8559,6 +8732,17 @@
       "example": {
         "paite": "Ka theisiam zek",
         "english": "I understand a little."
+      }
+    },
+    {
+      "paite": "Ka thuakna",
+      "english": "I experienced/suffered",
+      "note": null,
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Ka khekor teng akawt gaivek vuak ka thuakna.",
+        "english": "His pants are wet from rain."
       }
     },
     {
@@ -10204,6 +10388,17 @@
       "example": null
     },
     {
+      "paite": "Khuangtum",
+      "english": "Drum beat / drumming",
+      "note": "khuang = drum; -tum relates to the beating/sound of the drum",
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Khuangtum toh kituak in a laam uh.",
+        "english": "The dancers move to the beat of drums."
+      }
+    },
+    {
       "paite": "Khuk",
       "english": "Roll",
       "note": null,
@@ -10253,6 +10448,17 @@
       "source": "contributed",
       "reviewed_by": "Richard Ngaihte",
       "example": null
+    },
+    {
+      "paite": "Khut",
+      "english": "Hand",
+      "note": null,
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Aman muza/moja a khut in sawp.",
+        "english": "He washes his socks by hand."
+      }
     },
     {
       "paite": "Khut-tum",
@@ -11223,6 +11429,17 @@
     },
     {
       "paite": "Kituak",
+      "english": "In time with / matching / in accordance with",
+      "note": "kituak in = in time with, in harmony with",
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Khuangtum toh kituak in a laam uh.",
+        "english": "The dancers move to the beat of drums."
+      }
+    },
+    {
+      "paite": "Kituak",
       "english": "Match",
       "note": null,
       "source": "note",
@@ -12049,6 +12266,17 @@
       "example": {
         "paite": "Sangvui leh tui a helkhawm/ gawmkhawm",
         "english": "She mixed the flour and water."
+      }
+    },
+    {
+      "paite": "Lei",
+      "english": "Buy / bought",
+      "note": null,
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Allu ser nih ka lei uh.",
+        "english": "We bought two kilos of potatoes."
       }
     },
     {
@@ -13538,6 +13766,17 @@
       "example": null
     },
     {
+      "paite": "Moja",
+      "english": "Socks",
+      "note": "variant of muza",
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Aman muza/moja a khut in sawp.",
+        "english": "He washes his socks by hand."
+      }
+    },
+    {
       "paite": "Mombati",
       "english": "Candle",
       "note": null,
@@ -13669,6 +13908,17 @@
       "example": {
         "paite": "Huai minu ahihlouhleh huai nu in a phone apan music a ngaikhia",
         "english": "She listens to music on her phone."
+      }
+    },
+    {
+      "paite": "Muza",
+      "english": "Socks",
+      "note": "also given as moja",
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Aman muza/moja a khut in sawp.",
+        "english": "He washes his socks by hand."
       }
     },
     {
@@ -15694,6 +15944,17 @@
       "example": null
     },
     {
+      "paite": "Phaitam",
+      "english": "Yard",
+      "note": null,
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Amau phaitam ahon hahsiang pih uh.",
+        "english": "They helped us clean the yard."
+      }
+    },
+    {
       "paite": "Phalbi",
       "english": "Winter",
       "note": null,
@@ -16926,6 +17187,17 @@
       }
     },
     {
+      "paite": "Sauce",
+      "english": "Sauce",
+      "note": "loanword",
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Ama'n sauce a chiam in anui.",
+        "english": "He tasted the sauce and smiled."
+      }
+    },
+    {
       "paite": "Saulim",
       "english": "Home",
       "note": null,
@@ -16977,6 +17249,17 @@
       "example": {
         "paite": "Kangtalai inn tan a sawn tung.",
         "english": "He pushes the cart home."
+      }
+    },
+    {
+      "paite": "Sawp",
+      "english": "Washes",
+      "note": null,
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Aman muza/moja a khut in sawp.",
+        "english": "He washes his socks by hand."
       }
     },
     {
@@ -17078,6 +17361,17 @@
       "source": "contributed",
       "reviewed_by": "Richard Ngaihte",
       "example": null
+    },
+    {
+      "paite": "Ser",
+      "english": "Kilo (unit of weight)",
+      "note": null,
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Allu ser nih ka lei uh.",
+        "english": "We bought two kilos of potatoes."
+      }
     },
     {
       "paite": "Seseih",
@@ -20263,6 +20557,17 @@
       "example": {
         "paite": "Dakkal 2 (nih) tak vuahzu eive le.",
         "english": "The rain lasted for two hours."
+      }
+    },
+    {
+      "paite": "Vuak",
+      "english": "From",
+      "note": null,
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Ka khekor teng akawt gaivek vuak ka thuakna.",
+        "english": "His pants are wet from rain."
       }
     },
     {
