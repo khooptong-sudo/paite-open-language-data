@@ -14,7 +14,7 @@ This folder is rebuilt from the site every night. A source that is withdrawn dis
 
 ## Files
 
-- `sources.jsonl`: one line per source. Fields: `id`, `kind`, `title`, `author`, `publisher`, `year`, `language` (`pck` Paite, `en` English, `mixed`), `url`, `rights`, `rights_note`, `licence`, `credit`, `passages`.
+- `sources.jsonl`: one line per source. Fields: `id`, `translation_of` (the `id` of the source this one translates, so the two are the same piece in two languages; otherwise null), `kind`, `title`, `author`, `publisher`, `year`, `language` (`pck` Paite, `en` English, `mixed`), `url`, `rights`, `rights_note`, `licence`, `credit`, `passages`.
 - `passages.jsonl`: one line per passage. Fields: `id` (`wiki:<source>:<ordinal>`), `source`, `ordinal`, `locator`, `language`, `text`, `licence`, `credit`.
 
 ## Sources
