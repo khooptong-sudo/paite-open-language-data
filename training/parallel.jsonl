@@ -55319,6 +55319,36 @@
 {"id": "community:915", "paite": "Puansan pen analh mahmah.", "english": "The red dress looks very nice.", "source": "community", "split": "train"}
 {"id": "community:928", "paite": "Ka sanggampa'n a khekol a botsia.", "english": "My brother tore his new trousers.", "source": "community", "split": "train"}
 {"id": "community:932", "paite": "Dawr ah khedap leh chappal a kizuak.", "english": "The shop sells shoes and sandals.", "source": "community", "split": "train"}
+{"id": "community:317", "paite": "Ka innvengte uh toh an/nektheih ka nekhawm uh.", "english": "We shared the food with our neighbors.", "source": "community", "split": "train"}
+{"id": "community:1593", "paite": "Hiai khua a galmuang in anop chi mahmah.", "english": "This place is peaceful and looks really nice.", "source": "community", "split": "train"}
+{"id": "community:1896", "paite": "Tuipiau a tai nuam kasa", "english": "I like running on the beach.", "source": "community", "split": "train"}
+{"id": "community:2082", "paite": "Tuni baih tak in khua a paisan/nusia", "english": "S/he left the village early in the morning.", "source": "community", "split": "train"}
+{"id": "community:2298", "paite": "Vuah azuk khit chiangin lei akawt.", "english": "The ground becomes wet after the rain.", "source": "community", "split": "train"}
+{"id": "community:2576", "paite": "Alawm ading thilpiak neu khat a leisak.", "english": "He bought a small gift for his friend.", "source": "community", "split": "train"}
+{"id": "community:2733", "paite": "Kimawlna et nuam ka sa.", "english": "I love to watch sports.", "source": "community", "split": "train"}
+{"id": "community:2755", "paite": "Naupangte'n kimawl nuam a sa uh.", "english": "The children love to play.", "source": "community", "split": "train"}
+{"id": "community:2936", "paite": "Ka tuipuan silh ziaka kawtlou kahi.", "english": "My raincoat keeps me dry.", "source": "community", "split": "train"}
+{"id": "community:820", "paite": "Lawmhoih in deihsak-lam/thuhilhna hoihtak hon pe zel ahi.", "english": "A friend gives good advice.", "source": "community", "split": "train"}
+{"id": "community:934", "paite": "Ka puante uh akeuta.", "english": "Our clothes are dry now.", "source": "community", "split": "train"}
+{"id": "community:934:1", "paite": "I puante uh keuta.", "english": "Our clothes are dry now.", "source": "community", "split": "train"}
+{"id": "community:939", "paite": "Ka jacket a zip/kilhna kitan om ahi.", "english": "My jacket has a broken zipper.", "source": "community", "split": "train"}
+{"id": "community:939:1", "paite": "Ka puanak a kilhna asia.", "english": "My jacket has a broken zipper.", "source": "community", "split": "train"}
+{"id": "community:951", "paite": "ka puanak kawt chiingban ah ka zak/phou.", "english": "I hung my wet shirt on the line.", "source": "community", "split": "train"}
+{"id": "community:971", "paite": "Ka u/nau phone games te akimawl zel.", "english": "My brother plays games on his phone.", "source": "community", "split": "dev"}
+{"id": "community:991", "paite": "Ka phone alui lawta na a azattak mahmah lai.", "english": "My phone is old but useful.", "source": "community", "split": "train"}
+{"id": "community:1000", "paite": "Ama'n message a phone ah agelh.", "english": "She wrote a message on her phone.", "source": "community", "split": "train"}
+{"id": "community:1034", "paite": "Hiai biakin kum tampi paisa a kibawl ahi.", "english": "The church was built many years ago.", "source": "community", "split": "train"}
+{"id": "community:1039", "paite": "Biakin dak gin ngaih a ngaih ahi.", "english": "The church bell is very loud.", "source": "community", "split": "train"}
+{"id": "community:1039:1", "paite": "Biakin dak khetging ngaih a ngaih ahi.", "english": "The church bell is very loud.", "source": "community", "split": "train"}
+{"id": "community:1040", "paite": "Kalmasa in biakin hihsiangna ah ka va tel a, kava hahsiang pih.", "english": "I helped clean the church last week.", "source": "community", "split": "train"}
+{"id": "community:1042", "paite": "Biakin tung masapen kou kahi uh.", "english": "We arrived at church before everyone.", "source": "community", "split": "train"}
+{"id": "community:1042:1", "paite": "Kuamah biakin tun ma in kou ka tung uh.", "english": "We arrived at church before everyone.", "source": "community", "split": "train"}
+{"id": "community:1045", "paite": "Biakin apat in ka sanggamnu/pa inn ah apai.", "english": "My cousin walks home from church.", "source": "community", "split": "test"}
+{"id": "community:1057", "paite": "Etchetna om ding pen a lunggim pih uh.", "english": "They look worried about the test.", "source": "community", "split": "train"}
+{"id": "community:1070", "paite": "Amau athuthak zak uh a kipahpih uh.", "english": "They are happy with the news.", "source": "community", "split": "train"}
+{"id": "community:1074", "paite": "Kihou zoh in ka zangkhai zot uh.", "english": "We felt relieved after the talk.", "source": "community", "split": "train"}
+{"id": "community:1074:1", "paite": "Kihoulimna in puakgik a zang sak tuan.", "english": "We felt relieved after the talk.", "source": "community", "split": "train"}
+{"id": "community:1089", "paite": "A thugen ma in a nervous mahmah.", "english": "He felt nervous before the speech.", "source": "community", "split": "train"}
 {"id": "community:239", "paite": "Dawr nei pa sum a pe khin.", "english": "He paid the shopkeeper.", "source": "community", "split": "train"}
 {"id": "community:241", "paite": "Khedap hoih hiah a zuak uh", "english": "They sell good shoes here.", "source": "community", "split": "train"}
 {"id": "community:223", "paite": "Huainu'n sumsiik sawm a pia", "english": "She paid ten coins.", "source": "community", "split": "train"}
