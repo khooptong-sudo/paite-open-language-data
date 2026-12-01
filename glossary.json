@@ -629,6 +629,17 @@
       }
     },
     {
+      "paite": "A kibawl ahi",
+      "english": "Was built",
+      "note": "passive construction",
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Hiai biakin kum tampi paisa a kibawl ahi.",
+        "english": "The church was built many years ago."
+      }
+    },
+    {
       "paite": "A kiliau/kizap uh",
       "english": "They swim",
       "note": "kiliau/kizap = swim",
@@ -801,6 +812,17 @@
       "example": {
         "paite": "Kha vak singseng nuai ah kho mipite a lum uh.",
         "english": "The village slept under a bright moon."
+      }
+    },
+    {
+      "paite": "A lunggim pih uh",
+      "english": "They look worried",
+      "note": null,
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Amau exam/etchetna a lunggim pih uh.",
+        "english": "They look worried about the test."
       }
     },
     {
@@ -2319,6 +2341,17 @@
       }
     },
     {
+      "paite": "Akimawl zel",
+      "english": "Plays (habitually)",
+      "note": "kimawl = to play; zel indicates habitual/continual action",
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Ka u/nau phone games te akimawl zel.",
+        "english": "My brother plays games on his phone."
+      }
+    },
+    {
       "paite": "Akipan",
       "english": "From",
       "note": null,
@@ -2452,6 +2485,17 @@
       "example": {
         "paite": "dohkan tung ah allu a kheh",
         "english": "She peels the potatoes on the table."
+      }
+    },
+    {
+      "paite": "Alui lawta",
+      "english": "Is old",
+      "note": "describes something as old/worn",
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Ka phone alui lawta na a azattak mahmah lai.",
+        "english": "My phone is old but useful."
       }
     },
     {
@@ -3251,6 +3295,17 @@
       "source": "contributed",
       "reviewed_by": "Sutzalian Tonsing",
       "example": null
+    },
+    {
+      "paite": "Azattak",
+      "english": "Useful",
+      "note": "from the note, meaning useful/valuable to use",
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Ka phone alui lawta na a azattak mahmah lai.",
+        "english": "My phone is old but useful."
+      }
     },
     {
       "paite": "Baang",
@@ -4580,6 +4635,17 @@
       "example": null
     },
     {
+      "paite": "Exam/etchetna",
+      "english": "Test/examination",
+      "note": null,
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Amau exam/etchetna a lunggim pih uh.",
+        "english": "They look worried about the test."
+      }
+    },
+    {
       "paite": "Field ah",
       "english": "To the field",
       "note": "field + locative/directional particle ah",
@@ -4648,6 +4714,17 @@
       "source": "contributed",
       "reviewed_by": "Min Khooptong",
       "example": null
+    },
+    {
+      "paite": "Games",
+      "english": "Games",
+      "note": "loanword",
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Ka u/nau phone games te akimawl zel.",
+        "english": "My brother plays games on his phone."
+      }
     },
     {
       "paite": "Gamla",
@@ -7671,6 +7748,17 @@
       }
     },
     {
+      "paite": "Ka jacket",
+      "english": "My jacket",
+      "note": null,
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Ka jacket a zip/kilhna kitan om ahi.",
+        "english": "My jacket has a broken zipper."
+      }
+    },
+    {
       "paite": "Ka khak",
       "english": "I send",
       "note": null,
@@ -8787,6 +8875,17 @@
       }
     },
     {
+      "paite": "Ka u/nau",
+      "english": "My brother/sibling",
+      "note": "u/nau covers older/younger sibling",
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Ka u/nau phone games te akimawl zel.",
+        "english": "My brother plays games on his phone."
+      }
+    },
+    {
       "paite": "Ka unaunu",
       "english": "My older sister",
       "note": "unaunu can refer to an older sister; the contributor notes it may also be naunu depending on context",
@@ -8966,6 +9065,17 @@
       "source": "contributed",
       "reviewed_by": null,
       "example": null
+    },
+    {
+      "paite": "Kahi uh",
+      "english": "We were / we did (first person plural marker)",
+      "note": null,
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Biakin tung masapen kou kahi uh.",
+        "english": "We arrived at church before everyone."
+      }
     },
     {
       "paite": "Kahla",
@@ -11393,6 +11503,17 @@
       }
     },
     {
+      "paite": "Kitan",
+      "english": "Broken",
+      "note": null,
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Ka jacket a zip/kilhna kitan om ahi.",
+        "english": "My jacket has a broken zipper."
+      }
+    },
+    {
       "paite": "Kitawl thei",
       "english": "Feel tired",
       "note": null,
@@ -11581,6 +11702,17 @@
       }
     },
     {
+      "paite": "Kou",
+      "english": "We (exclusive)",
+      "note": null,
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Biakin tung masapen kou kahi uh.",
+        "english": "We arrived at church before everyone."
+      }
+    },
+    {
       "paite": "Kou a di a",
       "english": "For us",
       "note": "benefactive phrase meaning 'for our sake/for us'",
@@ -11657,6 +11789,17 @@
       "example": {
         "paite": "Ama'n nitak annek khit/zoh in kuangte a sil.",
         "english": "He washes the plates after dinner."
+      }
+    },
+    {
+      "paite": "Kum",
+      "english": "Year",
+      "note": null,
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Hiai biakin kum tampi paisa a kibawl ahi.",
+        "english": "The church was built many years ago."
       }
     },
     {
@@ -13070,6 +13213,17 @@
       }
     },
     {
+      "paite": "Mahmah lai",
+      "english": "Still very much",
+      "note": "intensifier with 'lai' indicating still",
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Ka phone alui lawta na a azattak mahmah lai.",
+        "english": "My phone is old but useful."
+      }
+    },
+    {
       "paite": "Maimom",
       "english": "Spider",
       "note": null,
@@ -13224,6 +13378,17 @@
       "source": "contributed",
       "reviewed_by": "Sutzalian Tonsing",
       "example": null
+    },
+    {
+      "paite": "Masapen",
+      "english": "First / before everyone",
+      "note": null,
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Biakin tung masapen kou kahi uh.",
+        "english": "We arrived at church before everyone."
+      }
     },
     {
       "paite": "Mat",
@@ -15457,6 +15622,17 @@
       }
     },
     {
+      "paite": "Om ahi",
+      "english": "Has / there is",
+      "note": "assertive copula",
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Ka jacket a zip/kilhna kitan om ahi.",
+        "english": "My jacket has a broken zipper."
+      }
+    },
+    {
       "paite": "Omdan",
       "english": "Behaviour",
       "note": "Good behaviour",
@@ -15595,6 +15771,17 @@
       "example": {
         "paite": "Inlam pailel ka hi.",
         "english": "I am going home."
+      }
+    },
+    {
+      "paite": "Paisa",
+      "english": "Ago / past",
+      "note": null,
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Hiai biakin kum tampi paisa a kibawl ahi.",
+        "english": "The church was built many years ago."
       }
     },
     {
@@ -18267,6 +18454,17 @@
     },
     {
       "paite": "Tampi",
+      "english": "Many",
+      "note": null,
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Hiai biakin kum tampi paisa a kibawl ahi.",
+        "english": "The church was built many years ago."
+      }
+    },
+    {
+      "paite": "Tampi",
       "english": "Many; a lot",
       "note": null,
       "source": "note",
@@ -19726,6 +19924,17 @@
     },
     {
       "paite": "Tung",
+      "english": "Arrive / reach",
+      "note": null,
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Biakin tung masapen kou kahi uh.",
+        "english": "We arrived at church before everyone."
+      }
+    },
+    {
+      "paite": "Tung",
       "english": "On / top of",
       "note": null,
       "source": "note",
@@ -21160,6 +21369,17 @@
       "source": "contributed",
       "reviewed_by": "Richard Ngaihte",
       "example": null
+    },
+    {
+      "paite": "Zip/kilhna",
+      "english": "Zipper",
+      "note": "zipna also used",
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Ka jacket a zip/kilhna kitan om ahi.",
+        "english": "My jacket has a broken zipper."
+      }
     },
     {
       "paite": "Zoh chiangin",
