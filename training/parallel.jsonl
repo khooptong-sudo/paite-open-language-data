@@ -55349,6 +55349,13 @@
 {"id": "community:1074", "paite": "Kihou zoh in ka zangkhai zot uh.", "english": "We felt relieved after the talk.", "source": "community", "split": "train"}
 {"id": "community:1074:1", "paite": "Kihoulimna in puakgik a zang sak tuan.", "english": "We felt relieved after the talk.", "source": "community", "split": "train"}
 {"id": "community:1089", "paite": "A thugen ma in a nervous mahmah.", "english": "He felt nervous before the speech.", "source": "community", "split": "train"}
+{"id": "community:2163", "paite": "Ama'n sathau sa ah nga akang.", "english": "She fried the fish in hot oil.", "source": "community", "split": "train"}
+{"id": "community:2163:1", "paite": "Hiai minu'n ngasa sathau sa hithit ah akang.", "english": "She fried the fish in hot oil.", "source": "community", "split": "train"}
+{"id": "community:1175", "paite": "Hiai mi nu zingkal teng in park ah atai gige.", "english": "This lady runs in the park every morning.", "source": "community", "split": "train"}
+{"id": "community:1460", "paite": "Ka ticket zan in ka mangsak.", "english": "I lost my ticket yesterday.", "source": "community", "split": "train"}
+{"id": "community:1513", "paite": "Nitak chiangin khua/khosung a etlawm mahmah.", "english": "The village looks beautiful at night.", "source": "community", "split": "train"}
+{"id": "community:1805", "paite": "Ama'n nou a dum rong a tel.", "english": "She chose a small blue cup.", "source": "community", "split": "train"}
+{"id": "community:1834", "paite": "Innung lam ah ak ka khoi uh.", "english": "We keep chickens behind the house.", "source": "community", "split": "train"}
 {"id": "community:239", "paite": "Dawr nei pa sum a pe khin.", "english": "He paid the shopkeeper.", "source": "community", "split": "train"}
 {"id": "community:241", "paite": "Khedap hoih hiah a zuak uh", "english": "They sell good shoes here.", "source": "community", "split": "train"}
 {"id": "community:223", "paite": "Huainu'n sumsiik sawm a pia", "english": "She paid ten coins.", "source": "community", "split": "train"}
