@@ -2,7 +2,7 @@
 
 ## Contributors (verified sentences)
 
-- phualva \[500\]: 544
+- phualva \[500\]: 547
 - RICHARD SUANLIAN \[100\] \(reviewer\): 303
 - Sutzalian Tonsing \[100\] \(reviewer\): 288
 - Min Khooptong \[100\] \(reviewer\): 193
@@ -31,9 +31,9 @@
 - Ginpum: 5
 - H Pauliansiam: 5
 - Mang Hangzo: 5
+- Mawi Thomte: 5
 - S\. Tangpua Paite: 5
 - UlalTonsing: 5
-- Mawi Thomte: 4
 - Pausonmung: 4
 - Joycie Tonsing: 3
 - Lalthanghlun Guite: 3
@@ -44,6 +44,7 @@
 - Kimte Guite: 2
 - LEIVANG Muanrar Ngaihte: 2
 - Liansuanthang H: 2
+- Lunsonna Ngaihte: 2
 - Minlian Vuphil: 2
 - Samwise Guite: 2
 - Bianka\-pa Ngaihte: 1
@@ -55,10 +56,11 @@
 - Mang Tawmbing: 1
 - Muan Hatlang: 1
 - Nuntum: 1
+- Thang Tunglut: 1
 
 ## Reviewers (decisions)
 
-- Min Khooptong: 1089
+- Min Khooptong: 1095
 - Sutzalian Tonsing: 777
 - Richard Ngaihte: 75
 - K Lianthansang: 28
