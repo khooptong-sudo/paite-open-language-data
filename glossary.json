@@ -492,6 +492,17 @@
       }
     },
     {
+      "paite": "A in",
+      "english": "The house/wall",
+      "note": "in = house",
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Ama'n a in bang rong eng a nuh.",
+        "english": "He paints the wall yellow."
+      }
+    },
+    {
       "paite": "A kalh",
       "english": "Locks (it)",
       "note": "kalh = to lock; a = third-person subject marker",
@@ -747,6 +758,17 @@
       }
     },
     {
+      "paite": "A lam",
+      "english": "Builds / constructs",
+      "note": "a- agreement prefix with lam 'build'",
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Siamsinna inn lianlou khat Pastor pa'n a lam.",
+        "english": "The pastor builds a small school."
+      }
+    },
+    {
       "paite": "A lawm nu/pa",
       "english": "Her friend (female/male)",
       "note": "lawm = friend; nu/pa = female/male",
@@ -930,6 +952,17 @@
       "example": {
         "paite": "Tuni a nuam hia?",
         "english": "How's your day?"
+      }
+    },
+    {
+      "paite": "A nuh",
+      "english": "Paints (it)",
+      "note": "verb phrase for painting/coloring",
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Ama'n a in bang rong eng a nuh.",
+        "english": "He paints the wall yellow."
       }
     },
     {
@@ -2417,6 +2450,17 @@
       "example": null
     },
     {
+      "paite": "Akuah",
+      "english": "Kept (in)",
+      "note": null,
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Ama'n a awlai a sakhau ah akuah.",
+        "english": "She kept her ticket in her pocket."
+      }
+    },
+    {
       "paite": "Al",
       "english": "Salty",
       "note": null,
@@ -2453,6 +2497,17 @@
       "source": "contributed",
       "reviewed_by": "Richard Ngaihte",
       "example": null
+    },
+    {
+      "paite": "Alim",
+      "english": "Smells",
+      "note": "verb referring to smell",
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Buh/Meh gim alim (na) e.",
+        "english": "The food smells very nice."
+      }
     },
     {
       "paite": "Alim mahmah",
@@ -3270,6 +3325,17 @@
       }
     },
     {
+      "paite": "Awlai",
+      "english": "Ticket",
+      "note": "aw + lai; aw = ok/okayed/phal/phalna/lem etc., lai = paper",
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Ama'n a awlai a sakhau ah akuah.",
+        "english": "She kept her ticket in her pocket."
+      }
+    },
+    {
       "paite": "Awlawl in",
       "english": "Slowly",
       "note": "adverb form with -in",
@@ -3365,6 +3431,17 @@
       "source": "contributed",
       "reviewed_by": "Sutzalian Tonsing",
       "example": null
+    },
+    {
+      "paite": "Bang rong",
+      "english": "Wall",
+      "note": "compound used for 'wall'",
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Ama'n a in bang rong eng a nuh.",
+        "english": "He paints the wall yellow."
+      }
     },
     {
       "paite": "Bangchi tuk",
@@ -4294,6 +4371,17 @@
       }
     },
     {
+      "paite": "Dawrngaktu'n",
+      "english": "Shopkeeper",
+      "note": "ergative/agent form of dawrngaktu",
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Dawrngaktu'n hon en inchin nui.",
+        "english": "The shopkeeper smiled at us."
+      }
+    },
+    {
       "paite": "Deih",
       "english": "Want",
       "note": null,
@@ -4560,6 +4648,17 @@
     },
     {
       "paite": "E",
+      "english": "(sentence particle)",
+      "note": "sentence-final particle",
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Buh/Meh gim alim (na) e.",
+        "english": "The food smells very nice."
+      }
+    },
+    {
+      "paite": "E",
       "english": "(sentence-final particle)",
       "note": "assertive sentence ending",
       "source": "note",
@@ -4593,6 +4692,17 @@
     },
     {
       "paite": "En",
+      "english": "Look at / see",
+      "note": null,
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Dawrngaktu'n hon en inchin nui.",
+        "english": "The shopkeeper smiled at us."
+      }
+    },
+    {
+      "paite": "En",
       "english": "Watch / look at",
       "note": null,
       "source": "note",
@@ -4609,6 +4719,17 @@
       "source": "contributed",
       "reviewed_by": "Min Khooptong",
       "example": null
+    },
+    {
+      "paite": "Eng",
+      "english": "Yellow",
+      "note": "color term",
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Ama'n a in bang rong eng a nuh.",
+        "english": "He paints the wall yellow."
+      }
     },
     {
       "paite": "Ensuk",
@@ -5165,6 +5286,14 @@
       "note": null,
       "source": "contributed",
       "reviewed_by": "Richard Ngaihte",
+      "example": null
+    },
+    {
+      "paite": "Hausa",
+      "english": "Rich, Wealthy, Well-to-do",
+      "note": "Amau sungkuan mi hausa ahi uh.",
+      "source": "contributed",
+      "reviewed_by": "Min Khooptong",
       "example": null
     },
     {
@@ -6980,6 +7109,17 @@
       }
     },
     {
+      "paite": "Inchin",
+      "english": "At / toward",
+      "note": "postposition",
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Dawrngaktu'n hon en inchin nui.",
+        "english": "The shopkeeper smiled at us."
+      }
+    },
+    {
       "paite": "Inlam",
       "english": "At hometown",
       "note": null,
@@ -8429,6 +8569,17 @@
       "example": {
         "paite": "Kong ko chik a awl kha kha in ka pai uhi",
         "english": "We walked slowly along the narrow path."
+      }
+    },
+    {
+      "paite": "Ka paikhawm uh",
+      "english": "We walked together",
+      "note": "first person plural inclusive/exclusive form",
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Khua tan khe in ka paikhawm uh.",
+        "english": "We walked to the village together."
       }
     },
     {
@@ -9898,6 +10049,17 @@
       "source": "contributed",
       "reviewed_by": "Min Khooptong",
       "example": null
+    },
+    {
+      "paite": "Khe in",
+      "english": "Together",
+      "note": "appears as 'khe in' in the sentence",
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Khua tan khe in ka paikhawm uh.",
+        "english": "We walked to the village together."
+      }
     },
     {
       "paite": "Khe in",
@@ -11579,6 +11741,17 @@
       "example": null
     },
     {
+      "paite": "Kiveh tuah",
+      "english": "Visit each other",
+      "note": null,
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Thilpiak lianlou tawi in lawmta a kiveh tuah uh",
+        "english": "Friends visit each other with small gifts."
+      }
+    },
+    {
       "paite": "Kizepna puan",
       "english": "Dress",
       "note": null,
@@ -12647,6 +12820,17 @@
       "example": null
     },
     {
+      "paite": "Lianlou",
+      "english": "Small",
+      "note": null,
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Thilpiak lianlou tawi in lawmta a kiveh tuah uh",
+        "english": "Friends visit each other with small gifts."
+      }
+    },
+    {
       "paite": "Lianpi",
       "english": "Big/large",
       "note": null,
@@ -13506,6 +13690,17 @@
       "example": null
     },
     {
+      "paite": "Meh gim",
+      "english": "Food (cooked rice/food)",
+      "note": "subject of the sentence",
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Buh/Meh gim alim (na) e.",
+        "english": "The food smells very nice."
+      }
+    },
+    {
       "paite": "Mehhingte",
       "english": "Vegetables",
       "note": "plural form",
@@ -14103,6 +14298,17 @@
       "example": {
         "paite": "N'on panpih thei diam?",
         "english": "Can you help me?"
+      }
+    },
+    {
+      "paite": "Na",
+      "english": "Very",
+      "note": "intensifier",
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Buh/Meh gim alim (na) e.",
+        "english": "The food smells very nice."
       }
     },
     {
@@ -15455,6 +15661,17 @@
       }
     },
     {
+      "paite": "Nui",
+      "english": "Smiled / laughed",
+      "note": null,
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Dawrngaktu'n hon en inchin nui.",
+        "english": "The shopkeeper smiled at us."
+      }
+    },
+    {
       "paite": "Numei",
       "english": "Female / sister",
       "note": null,
@@ -15951,6 +16168,17 @@
       "source": "contributed",
       "reviewed_by": "Richard Ngaihte",
       "example": null
+    },
+    {
+      "paite": "Pastor pa'n",
+      "english": "The pastor (ergative)",
+      "note": "pa'n marks the agent",
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Siamsinna inn lianlou khat Pastor pa'n a lam.",
+        "english": "The pastor builds a small school."
+      }
     },
     {
       "paite": "Pat",
@@ -17658,6 +17886,17 @@
       }
     },
     {
+      "paite": "Siamsinna inn",
+      "english": "School (literally 'learning house')",
+      "note": "compound noun",
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Siamsinna inn lianlou khat Pastor pa'n a lam.",
+        "english": "The pastor builds a small school."
+      }
+    },
+    {
       "paite": "Siang tak in",
       "english": "Cleanly",
       "note": "siang = clean; tak in = adverbializer",
@@ -18487,6 +18726,17 @@
     },
     {
       "paite": "Tan",
+      "english": "To, towards",
+      "note": null,
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Khua tan khe in ka paikhawm uh.",
+        "english": "We walked to the village together."
+      }
+    },
+    {
+      "paite": "Tan",
       "english": "Towards",
       "note": null,
       "source": "note",
@@ -18681,6 +18931,17 @@
       "example": {
         "paite": "Ka lawmte tawh an leh sa meh ka ne uh.",
         "english": "We eat rice and meat with our friends."
+      }
+    },
+    {
+      "paite": "Tawi",
+      "english": "To carry along",
+      "note": null,
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Thilpiak lianlou tawi in lawmta a kiveh tuah uh",
+        "english": "Friends visit each other with small gifts."
       }
     },
     {
@@ -19105,6 +19366,17 @@
       "example": {
         "paite": "iInternet a pat thil thak tampi ii zil thei uh.",
         "english": "The internet helps us learn new things."
+      }
+    },
+    {
+      "paite": "Thilpiak",
+      "english": "Gift",
+      "note": null,
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Thilpiak lianlou tawi in lawmta a kiveh tuah uh",
+        "english": "Friends visit each other with small gifts."
       }
     },
     {
@@ -20532,6 +20804,28 @@
       "source": "contributed",
       "reviewed_by": "Richard Ngaihte",
       "example": null
+    },
+    {
+      "paite": "Vak-eng",
+      "english": "Yellow light",
+      "note": null,
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Pindan ah vak-eng a vak/tang.",
+        "english": "The yellow light shines in the room."
+      }
+    },
+    {
+      "paite": "Vak/tang",
+      "english": "Shines",
+      "note": null,
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Pindan ah vak-eng a vak/tang.",
+        "english": "The yellow light shines in the room."
+      }
     },
     {
       "paite": "Van ging",
