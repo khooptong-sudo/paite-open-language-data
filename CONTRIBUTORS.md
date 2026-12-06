@@ -27,6 +27,7 @@
 - Tunthianlal Hauzel: 9
 - Esther J\. Kimboi: 8
 - Suanbiaklun: 8
+- Lalhmangaih Hauzel: 6
 - Lunsonna Ngaihte: 6
 - Mawi Thomte: 6
 - ZAMKHOKAM GUITE: 6
@@ -52,7 +53,6 @@
 - Cindy Tonsing: 1
 - Deric tonsing: 1
 - Johnson: 1
-- Lalhmangaih Hauzel: 1
 - Madafacha: 1
 - Mang Tawmbing: 1
 - Muan Hatlang: 1
@@ -61,7 +61,7 @@
 
 ## Reviewers (decisions)
 
-- Min Khooptong: 1178
+- Min Khooptong: 1194
 - Sutzalian Tonsing: 777
 - Richard Ngaihte: 75
 - K Lianthansang: 28
