@@ -55445,6 +55445,22 @@
 {"id": "community:3128", "paite": "Ama'n gate tan hong kha in, mangpha hon khak.", "english": "She waved goodbye at the gate.", "source": "community", "split": "train"}
 {"id": "community:3145", "paite": "Ama'n sinsakpa/nu mangpha akhak.", "english": "She said goodbye to the teacher.", "source": "community", "split": "train"}
 {"id": "community:3136", "paite": "Nuihmai tak in ka inlengte kana vaidawn.", "english": "I welcome my guests with a smile.", "source": "community", "split": "train"}
+{"id": "community:909", "paite": "Sun nileng a hun zatnung in naupangte hoihtak in a ihmu uh.", "english": "The children sleep well after the long day.", "source": "community", "split": "train"}
+{"id": "community:1083", "paite": "Ki paisan ding dahhuai kisa hi.", "english": "We were sad to leave.", "source": "community", "split": "train"}
+{"id": "community:1508", "paite": "Ei hong zom dingin (mun) gamlapi apan in mi hong kuan (pai) uh.", "english": "People come from far places to join us.", "source": "community", "split": "train"}
+{"id": "community:1865", "paite": "Loukhoupa'n vuah lamen kawmtak in van lam a en.", "english": "The farmer looks at the sky for rain.", "source": "community", "split": "train"}
+{"id": "community:2037", "paite": "Amau bawngnawi thak zingkal teng in a zuak zel uh.", "english": "They sell fresh milk every morning.", "source": "community", "split": "train"}
+{"id": "community:2174", "paite": "Dohkan umkual in an kine.", "english": "We sat around the table and ate.", "source": "community", "split": "train"}
+{"id": "community:2375", "paite": "ka khe a na sim", "english": "My leg hurts a little.", "source": "community", "split": "train"}
+{"id": "community:2531", "paite": "Ama'n chi bawm neu khat ah akoih.", "english": "She keeps the salt in a small jar.", "source": "community", "split": "train"}
+{"id": "community:2574", "paite": "Naupangpa'n car tan ah thilbawm ava paw phei.", "english": "The boy carried the box to the car.", "source": "community", "split": "train"}
+{"id": "community:2584", "paite": "Tuni a di'n dawr akikhak ta.", "english": "They closed the shop for the day.", "source": "community", "split": "train"}
+{"id": "community:2659", "paite": "Uite'n nitak chiangin huan/lou a veng uh.", "english": "The dogs guard the field during the night.", "source": "community", "split": "dev"}
+{"id": "community:2768", "paite": "Nisa nuai ah kimawl nuam kasa.", "english": "I like to play in the sun.", "source": "community", "split": "dev"}
+{"id": "community:2849", "paite": "Naupangte'n a kimawl zoh un tui a dawn uh.", "english": "The children drink water after the game.", "source": "community", "split": "train"}
+{"id": "community:2850", "paite": "Am'an a khedap kongkhak gei ah akoih.", "english": "She puts her shoes near the door.", "source": "community", "split": "train"}
+{"id": "community:2864", "paite": "Naupangnu'n pak khat alawm apia.", "english": "The girl gives a flower to her friend.", "source": "community", "split": "train"}
+{"id": "community:2919", "paite": "Naupangpa'n a khekoltom a botkek.", "english": "The boy tore his shorts.", "source": "community", "split": "train"}
 {"id": "community:239", "paite": "Dawr nei pa sum a pe khin.", "english": "He paid the shopkeeper.", "source": "community", "split": "train"}
 {"id": "community:241", "paite": "Khedap hoih hiah a zuak uh", "english": "They sell good shoes here.", "source": "community", "split": "train"}
 {"id": "community:223", "paite": "Huainu'n sumsiik sawm a pia", "english": "She paid ten coins.", "source": "community", "split": "train"}
