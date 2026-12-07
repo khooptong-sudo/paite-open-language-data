@@ -1,0 +1,17 @@
+{
+  "version": "1.5.0",
+  "date": "2026-12-07",
+  "counts": {
+    "sentences": 1997,
+    "cc0": 1148,
+    "ccby": 849,
+    "recordings": 64,
+    "oral": 0,
+    "words": 2281,
+    "dictionary": 23006,
+    "entities": 0,
+    "facts": 0,
+    "parallel": 56505,
+    "monolingual": 31104
+  }
+}
