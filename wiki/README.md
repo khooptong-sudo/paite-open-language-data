@@ -1,6 +1,6 @@
 # Paite Wiki sources
 
-Texts the [Paite Wiki](https://paite.lamkalabs.com/wiki) is built on, with every passage the wiki can quote. 3 sources, 100 passages.
+Texts the [Paite Wiki](https://paite.lamkalabs.com/wiki) is built on, with every passage the wiki can quote. 4 sources, 122 passages.
 
 - **Source:** Paite Daily (https://paite.lamkalabs.com), the Paite Wiki's approved sources.
 - **Licence:** CC BY 4.0 (`CC-BY-4.0`). Each line also carries its own `licence` and `credit`.
@@ -24,3 +24,4 @@ This folder is rebuilt from the site every night. A source that is withdrawn dis
 | wiki:3404 | Paite Te Kuate Ahi Ua? (Original) | Vungzamuan Valte | December, 2026 | article | en | 50 |
 | wiki:3598 | LAMKA VS. CHURACHANDPUR: INDIGENOUS NAME VS. IMPOSED TITLE, WHICH CAME FIRST? | Vungzamuan Valte |  | article | en | 9 |
 | wiki:3627 | PAITE TE KUATE AHI UA! (Paite - Original) | Vungzamuan Valte |  | article | pck | 41 |
+| wiki:3799 | Mualpi Khua Ah | Khamzasawm Guite | 2018 | article | pck | 22 |
