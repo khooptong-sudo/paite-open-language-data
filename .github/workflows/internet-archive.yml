@@ -1,0 +1,39 @@
+yaml
+Copies each published release to the Internet Archive. Needs the repo secrets IA_ACCESS_KEY and IA_SECRET_KEY.
+name: Internet Archive copy
+on:
+  release:
+    types: [published]
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.release.tag_name }}
+      - name: Upload to the Internet Archive
+        env:
+          IA_ACCESS_KEY: ${{ secrets.IA_ACCESS_KEY }}
+          IA_SECRET_KEY: ${{ secrets.IA_SECRET_KEY }}
+          TAG: ${{ github.event.release.tag_name }}
+        run: |
+          if [ -z "$IA_ACCESS_KEY" ] || [ -z "$IA_SECRET_KEY" ]; then
+            echo "IA_ACCESS_KEY or IA_SECRET_KEY is not set: skipping the Internet Archive copy."
+            exit 0
+          fi
+          VERSION="${TAG#v}"
+          ID="paite-open-language-data-v${VERSION}"
+          ZIP="${ID}.zip"
+          git archive --format=zip -o "$ZIP" HEAD
+          pip install internetarchive
+          mkdir -p ~/.config/internetarchive
+          printf "[s3]\naccess = %s\nsecret = %s\n" "$IA_ACCESS_KEY" "$IA_SECRET_KEY" > ~/.config/internetarchive/ia.ini
+          ia upload "$ID" "$ZIP" MANIFEST.sha256 \
+            --metadata="title:Paite Open Language Data ${VERSION}" \
+            --metadata="creator:Paite Daily contributors" \
+            --metadata="date:$(date -u +%Y-%m-%d)" \
+            --metadata="licenseurl:https://creativecommons.org/licenses/by/4.0/" \
+            --metadata="description:Open Paite-English language data, version ${VERSION}. Sentence pairs are CC0 1.0 or CC BY 4.0, marked on each line. Zenodo DOI (all versions): https://doi.org/10.5281/zenodo.23349155" \
+            --metadata="collection:opensource_media" \
+            --metadata="mediatype:data" \
+            --metadata="subject:Paite;Tibeto-Burman;language data"
