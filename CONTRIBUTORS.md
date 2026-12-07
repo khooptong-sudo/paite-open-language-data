@@ -2,10 +2,10 @@
 
 ## Contributors (verified sentences)
 
-- phualva \[500\]: 577
+- phualva \[500\]: 579
 - RICHARD SUANLIAN \[100\] \(reviewer\): 303
 - Sutzalian Tonsing \[100\] \(reviewer\): 292
-- Min Khooptong \[100\] \(reviewer\): 213
+- Min Khooptong \[100\] \(reviewer\): 214
 - Kyekym \[100\]: 185
 - Khamsonlal Guite \[100\]: 110
 - Siam Vualnam \[50\]: 90
@@ -50,9 +50,11 @@
 - Minlian Vuphil: 2
 - Samwise Guite: 2
 - Bianka\-pa Ngaihte: 1
+- Ceebee: 1
 - Cindy Tonsing: 1
 - Deric tonsing: 1
 - Johnson: 1
+- Kevin Hauzel: 1
 - Madafacha: 1
 - Mang Tawmbing: 1
 - Muan Hatlang: 1
@@ -61,7 +63,7 @@
 
 ## Reviewers (decisions)
 
-- Min Khooptong: 1194
+- Min Khooptong: 1246
 - Sutzalian Tonsing: 777
 - Richard Ngaihte: 75
 - K Lianthansang: 28
