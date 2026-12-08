@@ -54522,8 +54522,8 @@
 {"id": "community:271", "paite": "Minu'n akhut langkhat in ball man hi.", "english": "She catches the ball with one hand.", "source": "community", "split": "train"}
 {"id": "community:271:1", "paite": "Aman a khut langkhat in ball a man hi", "english": "She catches the ball with one hand.", "source": "community", "split": "train"}
 {"id": "community:297", "paite": "Zingkal teng in antang ka huan.", "english": "I cook rice every morning.", "source": "community", "split": "train"}
-{"id": "community:310", "paite": "Bel ah tui a sou.", "english": "The water boils in the pot.", "source": "community", "split": "train"}
-{"id": "community:316", "paite": "Pasal khat in nou sung ah Nawitui a sung", "english": "He poured milk into a cup.", "source": "community", "split": "train"}
+{"id": "community:310", "paite": "Bel a tui a sou.", "english": "The water boils in the pot.", "source": "community", "split": "train"}
+{"id": "community:316", "paite": "Pasal khat in nou sung ah nawitui a sung", "english": "He poured milk into a cup.", "source": "community", "split": "train"}
 {"id": "community:253", "paite": "ka sanggam pa cricket kimawl a ut", "english": "My brother likes to play cricket.", "source": "community", "split": "train"}
 {"id": "community:328", "paite": "Ama'n aktui leh sathau hontawi hi.", "english": "She bought eggs and cooking oil.", "source": "community", "split": "train"}
 {"id": "community:359", "paite": "Beelpi a ann huan ahi", "english": "The rice cooks in a big pot.", "source": "community", "split": "train"}
@@ -55508,6 +55508,47 @@
 {"id": "community:3104", "paite": "Nitakpha, Pu!", "english": "Good evening, sir.", "source": "community", "split": "dev"}
 {"id": "community:3335", "paite": "Tu'n huihvot anung lel hi.", "english": "A cool breeze is blowing now.", "source": "community", "split": "train"}
 {"id": "community:2758", "paite": "A khetbuk luipen a kise sak", "english": "He broke his old bat.", "source": "community", "split": "train"}
+{"id": "community:2867", "paite": "Naupangpa tang sanglou akal.", "english": "The boy climbs the small hill.", "source": "community", "split": "train"}
+{"id": "community:1069", "paite": "Amah a result ah a lungkim zoukei.", "english": "He felt disappointed with the result.", "source": "community", "split": "train"}
+{"id": "community:1069:1", "paite": "Amah kha a result ah alungtung zolou ahi.", "english": "He felt disappointed with the result.", "source": "community", "split": "train"}
+{"id": "community:263", "paite": "Ka team deih pen uh tha ka pia uh.", "english": "We cheer for our favorite team.", "source": "community", "split": "dev"}
+{"id": "community:2033", "paite": "Huai dawr ah vanman tawm ahi.", "english": "The prices are low at that stall.", "source": "community", "split": "train"}
+{"id": "community:2301", "paite": "Vuahzuk khit chiangin lampi ah tui aluang zel.", "english": "Water flows down the street after rain.", "source": "community", "split": "train"}
+{"id": "community:2739", "paite": "Pasalte vuahnuai ah akimawl uh.", "english": "The boys play in the rain.", "source": "community", "split": "dev"}
+{"id": "community:3525", "paite": "A khut a sum neente a sim", "english": "He/She is counting the coins in his/her hands.", "source": "community", "split": "train"}
+{"id": "community:1905", "paite": "Tuikhuk ah naupang te'n tui a tawi uh", "english": "The children/kids are fetching water from the well.", "source": "community", "split": "train"}
+{"id": "community:2158", "paite": "Hehpihtakin na nekkhit chiah na kuang sawp/sil ngal in.", "english": "Please wash the plates after eating.", "source": "community", "split": "train"}
+{"id": "community:2171", "paite": "Aman sa fridge sungah akoih.", "english": "She put the meat in the fridge.", "source": "community", "split": "train"}
+{"id": "community:2585", "paite": "Aman lawh sungah ann akoih.", "english": "She put the food in her basket.", "source": "community", "split": "train"}
+{"id": "community:2925", "paite": "Kallui in puan thak ka lei uh.", "english": "We bought new clothes last week.", "source": "community", "split": "train"}
+{"id": "community:3370", "paite": "Tu'n khua avot deuhta.", "english": "The weather is getting colder now.", "source": "community", "split": "train"}
+{"id": "community:3454", "paite": "Amah bazar sungah awl in a paisuak/paiphei.", "english": "He walks through the market slowly.", "source": "community", "split": "dev"}
+{"id": "community:287", "paite": "hattak in lampi ah a tai", "english": "She runs fast on the track.", "source": "community", "split": "dev"}
+{"id": "community:2749", "paite": "Niteng in a cycle/siiksakol ah a tuang hi", "english": "She rides her bicycle daily.", "source": "community", "split": "train"}
+{"id": "community:2757", "paite": "kimawlte tai ka en uh", "english": "We watch the players run.", "source": "community", "split": "train"}
+{"id": "community:3066", "paite": "Tuni a nuam hia?", "english": "How was your day?", "source": "community", "split": "train"}
+{"id": "community:3099", "paite": "Amau uniform silh in school akai uh.", "english": "They go to school wearing uniform", "source": "community", "split": "train"}
+{"id": "community:3102", "paite": "Zingpha, lawm", "english": "Good morning, my friend.", "source": "community", "split": "train"}
+{"id": "community:3355", "paite": "Huihnung in singkungte liingsak hi", "english": "The wind is making the trees move.", "source": "community", "split": "train"}
+{"id": "community:3462", "paite": "Bazar ah a sum a sim hi", "english": "He counts his money at the market.", "source": "community", "split": "train"}
+{"id": "community:3578", "paite": "kongkhak hon honsak hi", "english": "She opened the door for me.", "source": "community", "split": "train"}
+{"id": "community:2905", "paite": "Zan in coat a lei", "english": "He bought a warm coat yesterday.", "source": "community", "split": "train"}
+{"id": "community:1422", "paite": "Aman ann nek zoh in kuang a sil", "english": "After eating he/she washes the dishes.", "source": "community", "split": "train"}
+{"id": "community:1514", "paite": "Mite nileng in pau in nui peih uh e.", "english": "People laugh and talk all day long.", "source": "community", "split": "train"}
+{"id": "community:1611", "paite": "Ka khedap luite mi ka pia.", "english": "I gave my old shoes to others.", "source": "community", "split": "train"}
+{"id": "community:1814", "paite": "Van leidite ka gelhna ka sumang.", "english": "I lost my shopping list.", "source": "community", "split": "train"}
+{"id": "community:1836", "paite": "Aman haichite tui apia.", "english": "He carries water to the plants.", "source": "community", "split": "train"}
+{"id": "community:1859", "paite": "Lou bawlte'n nisa nuai ah lukhu akhu uh.", "english": "The farmer wears a hat in the sun.", "source": "community", "split": "train"}
+{"id": "community:2533", "paite": "Aman tuikhuk apat tui honkhai.", "english": "He brings water from the well.", "source": "community", "split": "train"}
+{"id": "community:2568", "paite": "Ama'n amantawm zaw di'n angen.", "english": "She asked for a lower price.", "source": "community", "split": "train"}
+{"id": "community:2589", "paite": "Ama'n a sakhau inn tan apua.", "english": "The woman carried her bags home.", "source": "community", "split": "train"}
+{"id": "community:2848", "paite": "Aman innlem agelh.", "english": "He draws a picture of a house.", "source": "community", "split": "train"}
+{"id": "community:2534", "paite": "An awl chikchik in ka ne.", "english": "I eat my food slowly.", "source": "community", "split": "train"}
+{"id": "community:2656", "paite": "Lampi zul ah singnou ka suan uh.", "english": "We plant saplings along the road.", "source": "community", "split": "train"}
+{"id": "community:1666", "paite": "Hiai room ah internet hat ahi.", "english": "The internet is strong/fast in this room.", "source": "community", "split": "train"}
+{"id": "community:2300", "paite": "Vuah azuk chiangin niliap ka paw zel.", "english": "I carry an umbrella when it rains.", "source": "community", "split": "train"}
+{"id": "community:2951", "paite": "Ka nu'n innsung siang tak in a koih gige.", "english": "My mother always keeps the house clean.", "source": "community", "split": "test"}
+{"id": "community:3012", "paite": "School ka kuan khawm zel uh.", "english": "We always went/go to school together.", "source": "community", "split": "train"}
 {"id": "community:239", "paite": "Dawr nei pa sum a pe khin.", "english": "He paid the shopkeeper.", "source": "community", "split": "train"}
 {"id": "community:241", "paite": "Khedap hoih hiah a zuak uh", "english": "They sell good shoes here.", "source": "community", "split": "train"}
 {"id": "community:223", "paite": "Huainu'n sumsiik sawm a pia", "english": "She paid ten coins.", "source": "community", "split": "train"}
