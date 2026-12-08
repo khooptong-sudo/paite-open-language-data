@@ -1,6 +1,6 @@
 # Paite word pairs: same meaning and opposite
 
-7 pairs of Paite words: 4 with the same meaning, 3 opposites.
+25 pairs of Paite words: 22 with the same meaning, 3 opposites.
 
 - **Source:** Paite Daily's Same & Opposite page (https://paite.lamkalabs.com).
 - **Licence:** CC BY 4.0 (`CC-BY-4.0`). Credit: Paite Open Language Data via Paite Daily (paite.lamkalabs.com), CC BY 4.0
