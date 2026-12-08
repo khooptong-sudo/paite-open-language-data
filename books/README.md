@@ -1,6 +1,6 @@
 # Paite books
 
-The text of books whose authors shared them with Paite Daily and agreed that the text may be in the open dataset. 2 books, 1986 passages.
+The text of books whose authors shared them with Paite Daily and agreed that the text may be in the open dataset. 3 books, 2530 passages.
 
 - **Source:** books shared by their authors on Paite Daily (https://paite.lamkalabs.com/books).
 - **Licence:** CC BY 4.0 (`CC-BY-4.0`), as each author agreed. Each line also carries its own `licence` and `credit`.
@@ -23,3 +23,4 @@ This folder is rebuilt from the site every night.
 |---|---|---|---|---|---|---|
 | book:1 | Ta'nglai Lumsuang (Rock of Ages) | Vungzamuan Valte | 2014 | pck | 280 | 1078 |
 | book:2 | Dohtam Lunggel | Vungzamuan Valte | 2019 | pck | 416 | 908 |
+| book:4 | The Paites | Dr. Th. Siamkhum | 2013 | en | 279 | 544 |
