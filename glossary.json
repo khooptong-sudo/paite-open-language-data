@@ -848,6 +848,17 @@
       }
     },
     {
+      "paite": "A lungkim zoukei",
+      "english": "Was not satisfied / felt disappointed",
+      "note": "negated expression of being pleased/satisfied",
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Amah a result ah a lungkim zoukei.",
+        "english": "He felt disappointed with the result."
+      }
+    },
+    {
       "paite": "A lungtang",
       "english": "Her heart",
       "note": null,
@@ -4112,6 +4123,14 @@
       "note": null,
       "source": "contributed",
       "reviewed_by": "Sutzalian Tonsing",
+      "example": null
+    },
+    {
+      "paite": "Chingpi",
+      "english": "Rhinoceros or Rhino",
+      "note": null,
+      "source": "contributed",
+      "reviewed_by": "Min Khooptong",
       "example": null
     },
     {
@@ -9396,6 +9415,14 @@
         "paite": "Kalteng in bazar akai/ahoh uh.",
         "english": "They visit the market every week."
       }
+    },
+    {
+      "paite": "Kaltou",
+      "english": "Climb up",
+      "note": null,
+      "source": "contributed",
+      "reviewed_by": "Min Khooptong",
+      "example": null
     },
     {
       "paite": "Kam",
@@ -17266,6 +17293,17 @@
       }
     },
     {
+      "paite": "Result",
+      "english": "Result",
+      "note": "loanword used in the Paite sentence",
+      "source": "note",
+      "reviewed_by": null,
+      "example": {
+        "paite": "Amah a result ah a lungkim zoukei.",
+        "english": "He felt disappointed with the result."
+      }
+    },
+    {
       "paite": "Rong",
       "english": "Colour/color",
       "note": "Hiai puanak a rong a nalh e",
@@ -20725,6 +20763,14 @@
       }
     },
     {
+      "paite": "Upata, Teekta",
+      "english": "Old age",
+      "note": null,
+      "source": "contributed",
+      "reviewed_by": "Min Khooptong",
+      "example": null
+    },
+    {
       "paite": "Utong",
       "english": "Peacock",
       "note": null,
@@ -21575,6 +21621,14 @@
       "note": null,
       "source": "contributed",
       "reviewed_by": "Sutzalian Tonsing",
+      "example": null
+    },
+    {
+      "paite": "Zingchiang or Zingchiah",
+      "english": "Tomorrow",
+      "note": null,
+      "source": "contributed",
+      "reviewed_by": "Min Khooptong",
       "example": null
     },
     {
