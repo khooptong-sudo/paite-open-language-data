@@ -12,7 +12,7 @@
 - Thang Elim \[50\]: 78
 - Ben Guite \[10\]: 39
 - H Jamginmuan \[10\]: 33
-- Fudge \[10\]: 29
+- Fudge \[10\]: 30
 - M Tangpua \[10\]: 28
 - Ginneilal samte \[10\]: 25
 - Hoihlun \[10\]: 21
@@ -61,11 +61,12 @@
 - Nuntum: 1
 - PAul: 1
 
-## Reviewers (decisions)
+## Reviewers
 
-- Min Khooptong: 1246
-- Sutzalian Tonsing: 777
-- Richard Ngaihte: 75
-- K Lianthansang: 28
-- Thangzamang Naulak: 5
-- Sumthanlian Suantak: 3
+- Dr\. Vungmuanching
+- K Lianthansang
+- Min Khooptong
+- Richard Ngaihte
+- Sumthanlian Suantak
+- Sutzalian Tonsing
+- Thangzamang Naulak
