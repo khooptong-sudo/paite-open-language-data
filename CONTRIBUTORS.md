@@ -5,7 +5,7 @@
 - phualva \[500\]: 579
 - RICHARD SUANLIAN \[100\] \(reviewer\): 303
 - Sutzalian Tonsing \[100\] \(reviewer\): 292
-- Min Khooptong \[100\] \(reviewer\): 214
+- Min Khooptong \[100\] \(reviewer\): 216
 - Kyekym \[100\]: 185
 - Khamsonlal Guite \[100\]: 110
 - Siam Vualnam \[50\]: 90
@@ -14,9 +14,11 @@
 - H Jamginmuan \[10\]: 33
 - Fudge \[10\]: 30
 - M Tangpua \[10\]: 28
+- S\!\_\!ngCanWrite \[10\]: 26
 - Ginneilal samte \[10\]: 25
 - Hoihlun \[10\]: 21
 - Pausiam Thomte \[10\]: 20
+- Biak Sang \[10\]: 18
 - George Thangmuansang \[10\]: 15
 - Maven Thawmte \[10\]: 15
 - Kimsawmching \[10\]: 14
