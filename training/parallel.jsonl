@@ -55549,6 +55549,35 @@
 {"id": "community:2300", "paite": "Vuah azuk chiangin niliap ka paw zel.", "english": "I carry an umbrella when it rains.", "source": "community", "split": "train"}
 {"id": "community:2951", "paite": "Ka nu'n innsung siang tak in a koih gige.", "english": "My mother always keeps the house clean.", "source": "community", "split": "test"}
 {"id": "community:3012", "paite": "School ka kuan khawm zel uh.", "english": "We always went/go to school together.", "source": "community", "split": "train"}
+{"id": "community:3331", "paite": "Zan in huihpi hattak anung.", "english": "We had a big storm yesterday.", "source": "community", "split": "train"}
+{"id": "community:3331:1", "paite": "Zan in huihpi naktak in anung.", "english": "We had a big storm yesterday.", "source": "community", "split": "train"}
+{"id": "community:1059", "paite": "Amah a khualzinna di a kithalop mahmah.", "english": "She was excited about the trip.", "source": "community", "split": "train"}
+{"id": "community:1607", "paite": "Ka sinsaktu kiang ah email ka khak.", "english": "I sent an email to my teacher.", "source": "community", "split": "train"}
+{"id": "community:2178", "paite": "Huan akipan anteh-louhing te ahing mahmah.", "english": "The vegetables are fresh from the garden.", "source": "community", "split": "train"}
+{"id": "community:2323", "paite": "Vuahtui in kong khak a theh kha.", "english": "The rain beat against the door.", "source": "community", "split": "train"}
+{"id": "community:2374", "paite": "Aman kongkhak gikpi asawn.", "english": "She pushes the heavy door.", "source": "community", "split": "dev"}
+{"id": "community:2612", "paite": "Kuang kum eng apan in ann ka ne uh.", "english": "We eat rice from a yellow bowl.", "source": "community", "split": "train"}
+{"id": "community:2747", "paite": "Amau akimawl lai un tui adawn uh.", "english": "They drink water during the match.", "source": "community", "split": "train"}
+{"id": "community:2756", "paite": "Aman keilam ah ball ahon pekphei.", "english": "She kicks the ball to me.", "source": "community", "split": "train"}
+{"id": "community:2847", "paite": "Naupangnu'n puanak san asilh.", "english": "The little girl wears a red dress.", "source": "community", "split": "test"}
+{"id": "community:2869", "paite": "Aman phalbi hun in puan lum asilh.", "english": "She wears a warm coat in winter.", "source": "community", "split": "dev"}
+{"id": "community:2912", "paite": "Aman kawnggak gak in a khekol ateng.", "english": "He wears a belt with his pants.", "source": "community", "split": "train"}
+{"id": "community:2914", "paite": "Aman towel hoihtak in a khep.", "english": "She folded the towels neatly.", "source": "community", "split": "train"}
+{"id": "community:3089", "paite": "Zanin bazar a lun petmah.", "english": "The market was a rush yesterday.", "source": "community", "split": "train"}
+{"id": "community:3130", "paite": "Amau kong ah honna vaidawn uh.", "english": "They greeted us at the door.", "source": "community", "split": "train"}
+{"id": "community:3150", "paite": "Mangpha a kikhak zawh un a kikhen uh.", "english": "They waved goodbye and left.", "source": "community", "split": "test"}
+{"id": "community:2594", "paite": "Dawr nai ka innkiang uah a om.", "english": "The shop is near our home.", "source": "community", "split": "train"}
+{"id": "community:3332", "paite": "Dakkal khat phial ahita vuak atheu na.", "english": "The rain stopped an hour ago.", "source": "community", "split": "train"}
+{"id": "community:3338", "paite": "Zan nitak a vanpi ging in naupang te a lausak.", "english": "Thunder scared the children last night.", "source": "community", "split": "train"}
+{"id": "community:3347", "paite": "Tusun nitum in vuah tam loulou a zu.", "english": "A light rain fell all day.", "source": "community", "split": "train"}
+{"id": "community:3349", "paite": "Pawtkhiakna di'n huih a hatlua.", "english": "It is too windy to walk outside.", "source": "community", "split": "train"}
+{"id": "community:3351", "paite": "Khua lum in anuam mahmah.", "english": "The weather is warm and pleasant.", "source": "community", "split": "train"}
+{"id": "community:3360", "paite": "Vuahzuk khit in luitui akhang.", "english": "The water in the river rose after the rain.", "source": "community", "split": "train"}
+{"id": "community:3363", "paite": "Vuahtheu in ni ahong suak.", "english": "The sun came out after the rain.", "source": "community", "split": "train"}
+{"id": "community:3653", "paite": "kon ngai lua", "english": "I love you", "source": "community", "split": "train"}
+{"id": "community:3389", "paite": "Mei aniam a, meh/ann kisuang awl in a min.", "english": "With the flame on low, the meal cooks slowly.", "source": "community", "split": "train"}
+{"id": "community:3432", "paite": "Dawrngakpa'n amah va dawrtute nuihmai a lak.", "english": "The shopkeeper greets his customers with a smiling face.", "source": "community", "split": "train"}
+{"id": "community:3459", "paite": "Bazar sun nitum in a kihong.", "english": "The market stays open all day.", "source": "community", "split": "train"}
 {"id": "community:239", "paite": "Dawr nei pa sum a pe khin.", "english": "He paid the shopkeeper.", "source": "community", "split": "train"}
 {"id": "community:241", "paite": "Khedap hoih hiah a zuak uh", "english": "They sell good shoes here.", "source": "community", "split": "train"}
 {"id": "community:223", "paite": "Huainu'n sumsiik sawm a pia", "english": "She paid ten coins.", "source": "community", "split": "train"}
