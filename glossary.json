@@ -15519,6 +15519,14 @@
       "example": null
     },
     {
+      "paite": "Niteng Hatna",
+      "english": "Daily Bread",
+      "note": "Huai Niteng Hatna laibu hon pe dih le.",
+      "source": "contributed",
+      "reviewed_by": "Min Khooptong",
+      "example": null
+    },
+    {
       "paite": "Niteng in",
       "english": "Every day",
       "note": "temporal phrase; niteng = every day, in = locative/temporal particle",
@@ -18592,6 +18600,14 @@
       "paite": "Sunmang",
       "english": "Daydream",
       "note": null,
+      "source": "contributed",
+      "reviewed_by": "Min Khooptong",
+      "example": null
+    },
+    {
+      "paite": "Suun",
+      "english": "Condole",
+      "note": "Misi suunna hun a pailel.",
       "source": "contributed",
       "reviewed_by": "Min Khooptong",
       "example": null
