@@ -14,7 +14,7 @@
 - H Jamginmuan \[10\]: 33
 - Fudge \[10\]: 30
 - M Tangpua \[10\]: 28
-- S\!\_\!ngCanWrite \[10\]: 26
+- S\!\_\!ngCanWrite \[10\]: 27
 - Ginneilal samte \[10\]: 25
 - Hoihlun \[10\]: 21
 - Pausiam Thomte \[10\]: 20
@@ -62,6 +62,7 @@
 - Muan Hatlang: 1
 - Nuntum: 1
 - PAul: 1
+- THAWMTE TEC CSC: 1
 
 ## Reviewers
 
