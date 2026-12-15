@@ -55578,6 +55578,8 @@
 {"id": "community:3389", "paite": "Mei aniam a, meh/ann kisuang awl in a min.", "english": "With the flame on low, the meal cooks slowly.", "source": "community", "split": "train"}
 {"id": "community:3432", "paite": "Dawrngakpa'n amah va dawrtute nuihmai a lak.", "english": "The shopkeeper greets his customers with a smiling face.", "source": "community", "split": "train"}
 {"id": "community:3459", "paite": "Bazar sun nitum in a kihong.", "english": "The market stays open all day.", "source": "community", "split": "train"}
+{"id": "community:588", "paite": "Ka tapa skul ah a kai", "english": "My son is going to school.", "source": "community", "split": "train"}
+{"id": "community:588:1", "paite": "My son goes to school.", "english": "My son is going to school.", "source": "community", "split": "train"}
 {"id": "community:239", "paite": "Dawr nei pa sum a pe khin.", "english": "He paid the shopkeeper.", "source": "community", "split": "train"}
 {"id": "community:241", "paite": "Khedap hoih hiah a zuak uh", "english": "They sell good shoes here.", "source": "community", "split": "train"}
 {"id": "community:223", "paite": "Huainu'n sumsiik sawm a pia", "english": "She paid ten coins.", "source": "community", "split": "train"}
