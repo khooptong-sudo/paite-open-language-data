@@ -5,20 +5,21 @@
 - phualva \[500\]: 579
 - RICHARD SUANLIAN \[100\] \(reviewer\): 303
 - Sutzalian Tonsing \[100\] \(reviewer\): 292
-- Min Khooptong \[100\] \(reviewer\): 216
+- Min Khooptong \[100\] \(reviewer\): 218
 - Kyekym \[100\]: 185
 - Khamsonlal Guite \[100\]: 110
 - Siam Vualnam \[50\]: 90
 - Thang Elim \[50\]: 78
+- S\!\_\!ngCanWrite \[10\]: 40
 - Ben Guite \[10\]: 39
 - H Jamginmuan \[10\]: 33
+- THAWMTE TEC CSC \[10\]: 31
 - Fudge \[10\]: 30
 - M Tangpua \[10\]: 28
-- S\!\_\!ngCanWrite \[10\]: 27
 - Ginneilal samte \[10\]: 25
 - Hoihlun \[10\]: 21
 - Pausiam Thomte \[10\]: 20
-- Biak Sang \[10\]: 18
+- Biak Sang \[10\]: 19
 - George Thangmuansang \[10\]: 15
 - Maven Thawmte \[10\]: 15
 - Kimsawmching \[10\]: 14
@@ -62,7 +63,6 @@
 - Muan Hatlang: 1
 - Nuntum: 1
 - PAul: 1
-- THAWMTE TEC CSC: 1
 
 ## Reviewers
 
