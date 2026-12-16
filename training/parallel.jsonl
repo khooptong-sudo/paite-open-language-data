@@ -55580,6 +55580,53 @@
 {"id": "community:3459", "paite": "Bazar sun nitum in a kihong.", "english": "The market stays open all day.", "source": "community", "split": "train"}
 {"id": "community:588", "paite": "Ka tapa skul ah a kai", "english": "My son is going to school.", "source": "community", "split": "train"}
 {"id": "community:588:1", "paite": "My son goes to school.", "english": "My son is going to school.", "source": "community", "split": "train"}
+{"id": "community:2853", "paite": "Naupangte'n a laibu phazahte uh hoihtak in asim uh.", "english": "The children count their books carefully.", "source": "community", "split": "train"}
+{"id": "community:2853:1", "paite": "Naupangte'n pilvangtak in a lehkhabu phazah uh a sim uh.", "english": "The children count their books carefully.", "source": "community", "split": "train"}
+{"id": "community:3475", "paite": "Bazar ah ka niliap ka mangngilh.", "english": "I forgot my umbrella at the market.", "source": "community", "split": "train"}
+{"id": "community:3475:1", "paite": "Bazar ah ka niliap ka mangngilh", "english": "I forgot my umbrella at the market.", "source": "community", "split": "train"}
+{"id": "community:3622", "paite": "Ka nopbawlna a n'ong hoh ziakin ka kipak", "english": "Thank you for coming to my party.", "source": "community", "split": "train"}
+{"id": "community:3622:1", "paite": "Ka nopbawlna ah n'ong tel man in kakipak.", "english": "Thank you for coming to my party.", "source": "community", "split": "train"}
+{"id": "community:3625", "paite": "Inn(lam) ka ngai/Inn(lam) ka hong.", "english": "I miss home.", "source": "community", "split": "train"}
+{"id": "community:3625:1", "paite": "Inn ka ngai.", "english": "I miss home.", "source": "community", "split": "train"}
+{"id": "community:3628", "paite": "Inn k'ong paipahta di.", "english": "I will come home soon.", "source": "community", "split": "train"}
+{"id": "community:3628:1", "paite": "Inn hong paipah di hita kahi.", "english": "I will come home soon.", "source": "community", "split": "train"}
+{"id": "community:3633", "paite": "N'on khotuah ziakin ka kipak.", "english": "Thank you for taking care of me.", "source": "community", "split": "dev"}
+{"id": "community:3633:1", "paite": "Kei n'on etkai ziakin ka kipak.", "english": "Thank you for taking care of me.", "source": "community", "split": "dev"}
+{"id": "community:3634", "paite": "Kon ngai law mahmah", "english": "I love you very much.", "source": "community", "split": "train"}
+{"id": "community:3634:1", "paite": "Kon ngai law mahmah", "english": "I love you very much.", "source": "community", "split": "train"}
+{"id": "community:3637", "paite": "Toupa hoih hi!", "english": "God is good.", "source": "community", "split": "train"}
+{"id": "community:3637:1", "paite": "Toupa hoih hi.", "english": "God is good.", "source": "community", "split": "train"}
+{"id": "community:3645", "paite": "Thilpiak n'on piak ziak in ka kipak.", "english": "Thank you for the gift.", "source": "community", "split": "train"}
+{"id": "community:3651", "paite": "N'on poimoh leh hiai ah ka om.", "english": "I am here if you need me.", "source": "community", "split": "train"}
+{"id": "community:3651:1", "paite": "Hiai ah ka om, n'on poimoh leh.", "english": "I am here if you need me.", "source": "community", "split": "train"}
+{"id": "community:3652", "paite": "Amah i lungtang uah a om gige ding", "english": "He will always be in our hearts.", "source": "community", "split": "train"}
+{"id": "community:3652:1", "paite": "Amah i lungtang uah om gige ding ahi.", "english": "He will always be in our hearts.", "source": "community", "split": "train"}
+{"id": "community:718", "paite": "Na pindan hihsiang in", "english": "Clean your room.", "source": "community", "split": "train"}
+{"id": "community:756", "paite": "Niteng in school kaitawp chiang in ka kisin/kizir zel uh.", "english": "We practise every day after school.", "source": "community", "split": "train"}
+{"id": "community:1097", "paite": "Amah maban a atup ah a hamhaih mel.", "english": "He looks confused about the plan.", "source": "community", "split": "train"}
+{"id": "community:1375", "paite": "Ka khe ah khedap ka bun.", "english": "I wear shoes on my feet.", "source": "community", "split": "train"}
+{"id": "community:1397", "paite": "A khuk pansan in box a domtou", "english": "He lifted the box with his knees.", "source": "community", "split": "dev"}
+{"id": "community:1631", "paite": "Ka lawm in ka thiltuah / ngaihtuah hon theihsiam pih mahmah", "english": "My friend understands my circumstances.", "source": "community", "split": "train"}
+{"id": "community:1693", "paite": "Biakinn kongkhak aki hong.", "english": "The church door is open.", "source": "community", "split": "train"}
+{"id": "community:1735", "paite": "Kapa'n tutna sia a bawl", "english": "My father is repairing the broken seat/chair.", "source": "community", "split": "train"}
+{"id": "community:1946", "paite": "Ka invengte’n biakinn tung a bawl thak uh", "english": "My neighbours are repairing the church rooftop.", "source": "community", "split": "train"}
+{"id": "community:1976", "paite": "Nasem di'n a kuan baih", "english": "He/she heads out to work early.", "source": "community", "split": "train"}
+{"id": "community:1986", "paite": "Ka inkuan ua di'n Pathian kiang ah kipahthu ka gen uh", "english": "We gave thanks to God for our family.", "source": "community", "split": "train"}
+{"id": "community:2040", "paite": "Aman radio neu a lei ut.", "english": "He wants to buy a small radio.", "source": "community", "split": "train"}
+{"id": "community:2209", "paite": "Ka lei in theikhum a chiam.", "english": "My tongue tastes a sweet fruit.", "source": "community", "split": "train"}
+{"id": "community:2330", "paite": "Phalbi zingkalte avot in adai thei mahmah.", "english": "Winter mornings are cold and quiet.", "source": "community", "split": "train"}
+{"id": "community:2343", "paite": "Huai minu ahihlouhleh huai nu in a phone apan music a ngaikhia", "english": "She listened to music through her phone.", "source": "community", "split": "train"}
+{"id": "community:2423", "paite": "Anhuan inn a siang in a vak.", "english": "The kitchen is clean and bright.", "source": "community", "split": "train"}
+{"id": "community:2429", "paite": "Dawr ah phulunsan ka lei mangngilh.", "english": "I forgot to buy onion at the shop.", "source": "community", "split": "dev"}
+{"id": "community:2439", "paite": "Melmuh-tongsan apab kimawlna ka en uh.", "english": "We watch the game through television", "source": "community", "split": "train"}
+{"id": "community:2441", "paite": "Anteh/Mehhingte siangthou in ki man mahmah e.", "english": "The vegetables are fresh and cheap.", "source": "community", "split": "train"}
+{"id": "community:2455", "paite": "Tuilum in nou te a sil/sawp uh.", "english": "They wash the cups with warm water.", "source": "community", "split": "train"}
+{"id": "community:2470", "paite": "Annek khit in tuivot ka dawn uh.", "english": "We drank cold water after our meal/food.", "source": "community", "split": "train"}
+{"id": "community:2509", "paite": "Niteng in thei ka ne uh.", "english": "We eat fruit every day.", "source": "community", "split": "test"}
+{"id": "community:2538", "paite": "Nek limtak aman a hon bawlsak.", "english": "He made a simple meal for us.", "source": "community", "split": "train"}
+{"id": "community:2554", "paite": "Aman counter ah an nekman apia.", "english": "He paid for the food at the counter.", "source": "community", "split": "train"}
+{"id": "community:2556", "paite": "Zan in puanak nih ka lei.", "english": "I bought two shirts yesterday.", "source": "community", "split": "train"}
+{"id": "community:2557", "paite": "Amau thei leh antang huai ah a zuak uh.", "english": "They sell fruit and rice there.", "source": "community", "split": "train"}
 {"id": "community:239", "paite": "Dawr nei pa sum a pe khin.", "english": "He paid the shopkeeper.", "source": "community", "split": "train"}
 {"id": "community:241", "paite": "Khedap hoih hiah a zuak uh", "english": "They sell good shoes here.", "source": "community", "split": "train"}
 {"id": "community:223", "paite": "Huainu'n sumsiik sawm a pia", "english": "She paid ten coins.", "source": "community", "split": "train"}
