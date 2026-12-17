@@ -10,10 +10,10 @@
 - Khamsonlal Guite \[100\]: 110
 - Siam Vualnam \[50\]: 90
 - Thang Elim \[50\]: 78
-- S\!\_\!ngCanWrite \[10\]: 40
+- S\!\_\!ngCanWrite \[10\]: 44
 - Ben Guite \[10\]: 39
+- THAWMTE TEC CSC \[10\]: 34
 - H Jamginmuan \[10\]: 33
-- THAWMTE TEC CSC \[10\]: 31
 - Fudge \[10\]: 30
 - M Tangpua \[10\]: 28
 - Ginneilal samte \[10\]: 25
