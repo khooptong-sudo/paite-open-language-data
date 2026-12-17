@@ -55627,6 +55627,13 @@
 {"id": "community:2554", "paite": "Aman counter ah an nekman apia.", "english": "He paid for the food at the counter.", "source": "community", "split": "train"}
 {"id": "community:2556", "paite": "Zan in puanak nih ka lei.", "english": "I bought two shirts yesterday.", "source": "community", "split": "train"}
 {"id": "community:2557", "paite": "Amau thei leh antang huai ah a zuak uh.", "english": "They sell fruit and rice there.", "source": "community", "split": "train"}
+{"id": "community:3623", "paite": "Cake ne ni", "english": "Let us eat the cake.", "source": "community", "split": "train"}
+{"id": "community:3623:1", "paite": "Huai cake ne ta ni uh.", "english": "Let us eat the cake.", "source": "community", "split": "train"}
+{"id": "community:3635", "paite": "Hehpihtakin tangthu hon hilh in.", "english": "Please tell me a story.", "source": "community", "split": "train"}
+{"id": "community:3635:1", "paite": "Hehpihtak in tangthu hon hilh in.", "english": "Please tell me a story.", "source": "community", "split": "train"}
+{"id": "community:3650", "paite": "Pathian in nang hon khamuan ding.", "english": "God will comfort you.", "source": "community", "split": "train"}
+{"id": "community:3650:1", "paite": "Pathian in hon lungmuan hen.", "english": "God will comfort you.", "source": "community", "split": "train"}
+{"id": "community:2004", "paite": "Tanghou man di apiak zoh in apai.", "english": "He paid for the bread and left.", "source": "community", "split": "train"}
 {"id": "community:239", "paite": "Dawr nei pa sum a pe khin.", "english": "He paid the shopkeeper.", "source": "community", "split": "train"}
 {"id": "community:241", "paite": "Khedap hoih hiah a zuak uh", "english": "They sell good shoes here.", "source": "community", "split": "train"}
 {"id": "community:223", "paite": "Huainu'n sumsiik sawm a pia", "english": "She paid ten coins.", "source": "community", "split": "train"}
