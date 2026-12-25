@@ -55634,6 +55634,22 @@
 {"id": "community:3650", "paite": "Pathian in nang hon khamuan ding.", "english": "God will comfort you.", "source": "community", "split": "train"}
 {"id": "community:3650:1", "paite": "Pathian in hon lungmuan hen.", "english": "God will comfort you.", "source": "community", "split": "train"}
 {"id": "community:2004", "paite": "Tanghou man di apiak zoh in apai.", "english": "He paid for the bread and left.", "source": "community", "split": "train"}
+{"id": "community:1448", "paite": "Counter ah ticket ka lei.", "english": "I buy a ticket at the counter.", "source": "community", "split": "train"}
+{"id": "community:1448:1", "paite": "Ticket chu counter ah ka lei.", "english": "I buy a ticket at the counter.", "source": "community", "split": "train"}
+{"id": "community:2586", "paite": "Puanak lum zong kahi.", "english": "I looked for a warm coat.", "source": "community", "split": "train"}
+{"id": "community:2586:1", "paite": "Coat lum en kahi.", "english": "I looked for a warm coat.", "source": "community", "split": "train"}
+{"id": "community:2726", "paite": "Ama'n ball nakpi in a pek.", "english": "He kicks the ball hard.", "source": "community", "split": "train"}
+{"id": "community:2728", "paite": "Ka pa cricket a lunglut.", "english": "My father likes cricket.", "source": "community", "split": "train"}
+{"id": "community:2907", "paite": "Ka khedapte a lui theilua.", "english": "My shoes are very old.", "source": "community", "split": "train"}
+{"id": "community:2907:1", "paite": "Ka khedapte a lui mahmah.", "english": "My shoes are very old.", "source": "community", "split": "train"}
+{"id": "community:2908", "paite": "Naupang in moza siang a bun.", "english": "The child put on clean socks.", "source": "community", "split": "train"}
+{"id": "community:2928", "paite": "Kholum chiangin slipper/kaihthrep ka bun.", "english": "I wear sandals when it is hot.", "source": "community", "split": "train"}
+{"id": "community:2948", "paite": "Aman a nasep khit in a puanak akhek.", "english": "He changed his shirt after work.", "source": "community", "split": "train"}
+{"id": "community:3117", "paite": "Tomchik ka kihou uh.", "english": "We talked for a short time.", "source": "community", "split": "train"}
+{"id": "community:3327", "paite": "Nisa a vaak lua.", "english": "The sun is very bright.", "source": "community", "split": "train"}
+{"id": "community:3328", "paite": "Tuni huih a hat.", "english": "The wind is strong today.", "source": "community", "split": "train"}
+{"id": "community:3329", "paite": "Zan nitak a vot e.", "english": "It was cold last night.", "source": "community", "split": "train"}
+{"id": "community:3329:1", "paite": "Zan nitak chu a vot e.", "english": "It was cold last night.", "source": "community", "split": "train"}
 {"id": "community:239", "paite": "Dawr nei pa sum a pe khin.", "english": "He paid the shopkeeper.", "source": "community", "split": "train"}
 {"id": "community:241", "paite": "Khedap hoih hiah a zuak uh", "english": "They sell good shoes here.", "source": "community", "split": "train"}
 {"id": "community:223", "paite": "Huainu'n sumsiik sawm a pia", "english": "She paid ten coins.", "source": "community", "split": "train"}
