@@ -556,6 +556,14 @@
     },
     {
       "paite": "A khawl tawldam",
+      "english": "Rest in peace",
+      "note": null,
+      "source": "contributed",
+      "reviewed_by": "Min Khooptong",
+      "example": null
+    },
+    {
+      "paite": "A khawl tawldam",
       "english": "Rests",
       "note": "tawldam also appears in the note",
       "source": "note",
@@ -2470,6 +2478,14 @@
         "paite": "Ama'n a awlai a sakhau ah akuah.",
         "english": "She kept her ticket in her pocket."
       }
+    },
+    {
+      "paite": "Al",
+      "english": "AI",
+      "note": null,
+      "source": "contributed",
+      "reviewed_by": "Min Khooptong",
+      "example": null
     },
     {
       "paite": "Al",
@@ -5508,6 +5524,14 @@
     },
     {
       "paite": "Hi",
+      "english": "Yes.",
+      "note": null,
+      "source": "contributed",
+      "reviewed_by": "Min Khooptong",
+      "example": null
+    },
+    {
+      "paite": "Hi",
       "english": "Is (copula/assertive particle)",
       "note": null,
       "source": "note",
@@ -5736,6 +5760,14 @@
     },
     {
       "paite": "Hiai pa",
+      "english": "This man.",
+      "note": null,
+      "source": "contributed",
+      "reviewed_by": "Min Khooptong",
+      "example": null
+    },
+    {
+      "paite": "Hiai pa",
       "english": "This man",
       "note": null,
       "source": "note",
@@ -5764,6 +5796,14 @@
     {
       "paite": "Hianggah",
       "english": "Grape",
+      "note": null,
+      "source": "contributed",
+      "reviewed_by": "Min Khooptong",
+      "example": null
+    },
+    {
+      "paite": "Hiauhiau",
+      "english": "Softly",
       "note": null,
       "source": "contributed",
       "reviewed_by": "Min Khooptong",
@@ -7927,6 +7967,14 @@
     },
     {
       "paite": "Ka khak",
+      "english": "I sent it.",
+      "note": null,
+      "source": "contributed",
+      "reviewed_by": "Min Khooptong",
+      "example": null
+    },
+    {
+      "paite": "Ka khak",
       "english": "I send",
       "note": null,
       "source": "contributed",
@@ -8198,6 +8246,14 @@
         "paite": "Vasa ka mu Biakin gei ah.",
         "english": "We saw a bird near the church."
       }
+    },
+    {
+      "paite": "Ka mu uh",
+      "english": "We found.",
+      "note": null,
+      "source": "contributed",
+      "reviewed_by": "Min Khooptong",
+      "example": null
     },
     {
       "paite": "Ka mu uh",
@@ -8794,6 +8850,14 @@
     },
     {
       "paite": "Ka pua lut uhi",
+      "english": "We carried in.",
+      "note": null,
+      "source": "contributed",
+      "reviewed_by": "Min Khooptong",
+      "example": null
+    },
+    {
+      "paite": "Ka pua lut uhi",
       "english": "We carried in",
       "note": "pua = carry; lut = enter/in; uhi marks plural agreement",
       "source": "note",
@@ -8824,6 +8888,14 @@
         "paite": "Hiai lukhu dum ka sangam-nu aa ahi",
         "english": "The blue hat belongs to my sister."
       }
+    },
+    {
+      "paite": "Ka sangamnu",
+      "english": "My sister.",
+      "note": null,
+      "source": "contributed",
+      "reviewed_by": "Min Khooptong",
+      "example": null
     },
     {
       "paite": "Ka sanggam nu'n",
@@ -9499,6 +9571,14 @@
         "paite": "Kapan amau hunlai thu hon hilh jel hi",
         "english": "My father tells us about his day."
       }
+    },
+    {
+      "paite": "Kar teng in",
+      "english": "Every week.",
+      "note": null,
+      "source": "contributed",
+      "reviewed_by": "Min Khooptong",
+      "example": null
     },
     {
       "paite": "Kar teng in",
@@ -10316,6 +10396,14 @@
     },
     {
       "paite": "Kho mipite",
+      "english": "Villagers",
+      "note": null,
+      "source": "contributed",
+      "reviewed_by": "Min Khooptong",
+      "example": null
+    },
+    {
+      "paite": "Kho mipite",
       "english": "The village people",
       "note": "kho = village; mipite = people",
       "source": "note",
@@ -10567,6 +10655,14 @@
     {
       "paite": "Khovel/Leitung",
       "english": "World",
+      "note": null,
+      "source": "contributed",
+      "reviewed_by": "Min Khooptong",
+      "example": null
+    },
+    {
+      "paite": "Khovot",
+      "english": "Cold weather.",
       "note": null,
       "source": "contributed",
       "reviewed_by": "Min Khooptong",
@@ -13946,6 +14042,14 @@
     },
     {
       "paite": "Mi tampi te",
+      "english": "Crowd",
+      "note": null,
+      "source": "contributed",
+      "reviewed_by": "Min Khooptong",
+      "example": null
+    },
+    {
+      "paite": "Mi tampi te",
       "english": "Many people",
       "note": "mi = people; tampi = many; te = plural marker",
       "source": "note",
@@ -15754,6 +15858,14 @@
     },
     {
       "paite": "Numeite'n",
+      "english": "Ladies",
+      "note": null,
+      "source": "contributed",
+      "reviewed_by": "Min Khooptong",
+      "example": null
+    },
+    {
+      "paite": "Numeite'n",
       "english": "Women (ergative)",
       "note": "numei 'woman' + -te plural + -n ergative",
       "source": "note",
@@ -16500,6 +16612,14 @@
     },
     {
       "paite": "Phek nem",
+      "english": "Carpet",
+      "note": null,
+      "source": "contributed",
+      "reviewed_by": "Min Khooptong",
+      "example": null
+    },
+    {
+      "paite": "Phek nem",
       "english": "Soft mats",
       "note": "phek = mat; nem = soft",
       "source": "note",
@@ -16627,6 +16747,14 @@
         "paite": "Aman kei receipt hon pia.",
         "english": "She gave me the receipt."
       }
+    },
+    {
+      "paite": "Piak",
+      "english": "Given",
+      "note": null,
+      "source": "contributed",
+      "reviewed_by": "Min Khooptong",
+      "example": null
     },
     {
       "paite": "Piak",
@@ -21106,6 +21234,14 @@
         "paite": "Vuah zuk khit in i kho Lampi te uah buan nawi a tam hi.",
         "english": "The village path was muddy after rain."
       }
+    },
+    {
+      "paite": "Vuahmal",
+      "english": "Raindrop",
+      "note": null,
+      "source": "contributed",
+      "reviewed_by": "Min Khooptong",
+      "example": null
     },
     {
       "paite": "Vuahmal",
