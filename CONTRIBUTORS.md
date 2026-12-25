@@ -6,20 +6,20 @@
 - RICHARD SUANLIAN \[100\] \(reviewer\): 303
 - Sutzalian Tonsing \[100\] \(reviewer\): 292
 - Min Khooptong \[100\] \(reviewer\): 218
-- Kyekym \[100\]: 185
+- Kyekym \[100\]: 204
 - Khamsonlal Guite \[100\]: 110
 - Siam Vualnam \[50\]: 90
 - Thang Elim \[50\]: 78
-- S\!\_\!ngCanWrite \[10\]: 44
+- S\!\_\!ngCanWrite \[10\]: 46
+- THAWMTE TEC CSC \[10\]: 41
 - Ben Guite \[10\]: 39
-- THAWMTE TEC CSC \[10\]: 34
 - H Jamginmuan \[10\]: 33
 - Fudge \[10\]: 30
 - M Tangpua \[10\]: 28
 - Ginneilal samte \[10\]: 25
 - Hoihlun \[10\]: 21
+- Biak Sang \[10\]: 20
 - Pausiam Thomte \[10\]: 20
-- Biak Sang \[10\]: 19
 - George Thangmuansang \[10\]: 15
 - Maven Thawmte \[10\]: 15
 - Kimsawmching \[10\]: 14
@@ -41,6 +41,7 @@
 - UlalTonsing: 5
 - Lian: 4
 - Pausonmung: 4
+- Ralte: 4
 - Thang Tunglut: 4
 - Joycie Tonsing: 3
 - Lalthanghlun Guite: 3
